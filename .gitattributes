@@ -1,0 +1,16 @@
+* text=auto eol=lf
+
+*.json text eol=lf
+*.jsonl text eol=lf
+*.csv text eol=lf
+*.mjs text eol=lf
+*.py text eol=lf
+*.md text eol=lf
+
+# The evidence is machine-written and read, never diffed by hand.
+data/raw/**/*.json -diff linguist-generated=true
+data/catalog/*.json -diff linguist-generated=true
+data/results.jsonl -diff linguist-generated=true
+
+# results.csv IS meant to be read in a diff: one row per measurement.
+data/results.csv text eol=lf

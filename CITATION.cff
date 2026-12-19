@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you cite these measurements, cite the versioned release, not the branch."
+title: "free-ai-lab: benchmarks and audits of free/open AI gateways"
+abstract: >-
+  A reproducible harness and raw dataset for the free and subsidised AI gateways
+  of late 2026 (FreeAI, Freepi, Command Code, Magpie). Eight models behind one
+  OpenAI-compatible endpoint were measured on latency, instruction compliance,
+  tool calling, code generation judged by executed tests, and long-context
+  retrieval. Verdicts are re-derivable from the stored raw responses.
+authors:
+  - alias: 10xdev4u-alt
+    name: "10xdev4u-alt"
+version: 0.1.0
+date-released: "2026-12-19"
+license: MIT
+license-url: "https://github.com/10xdev4u-alt/free-ai-lab/blob/main/LICENSE"
+repository-code: "https://github.com/10xdev4u-alt/free-ai-lab"
+url: "https://github.com/10xdev4u-alt/free-ai-lab"
+keywords:
+  - benchmark
+  - llm
+  - free-ai
+  - inference
+  - gateway
+  - latency
+  - tool-calling
+  - long-context
