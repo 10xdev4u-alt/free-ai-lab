@@ -75,7 +75,15 @@ const CASES = [
 let failures = 0;
 
 function expect(label, taskId, outcome, want, extra = {}) {
-  const got = taskById(taskId).grade(rec(outcome, extra), ctx);
+  let got;
+  try {
+    got = taskById(taskId).grade(rec(outcome, extra), ctx);
+  } catch (e) {
+    // A grader that cannot build its own fixture must say so, not return a verdict.
+    failures++;
+    console.log(`FAIL ${taskId}/${label}: grader threw — ${e.message}`);
+    return;
+  }
   const ok = got.pass === want;
   if (!ok) failures++;
   console.log(`${ok ? "ok  " : "FAIL"} ${taskId}/${label}: pass=${got.pass} (wanted ${want}) — ${got.detail}`);

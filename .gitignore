@@ -1,6 +1,7 @@
 data/.scratch/
 node_modules/
 *.log
+!bench/harness/fixtures/**/*.log
 .DS_Store
 .run.log
 

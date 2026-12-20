@@ -1,4 +1,5 @@
-import { mkdirSync, readdirSync, readFileSync, writeFileSync } from "node:fs";
+import { copyFileSync, existsSync, mkdirSync, mkdtempSync, readdirSync, rmSync } from "node:fs";
+import { tmpdir } from "node:os";
 import { join } from "node:path";
 
 import { codeOf, lastLine, passCount, runBash, runPython } from "../lib/grade.mjs";
@@ -68,14 +69,24 @@ It fails this assertion: running_max([-5, -2, -9]) should be [-5, -2, -2] but it
 Fix the function so it is correct for all integer inputs, including all-negative lists and the empty list.
 Output ONLY the corrected function, no prose, no markdown fences.`;
 
-/** Copy the log fixtures into a fresh scratch dir so a model cannot be scored on a dirty tree. */
+// The prompt names this absolute path, so the answers reference it. The grader
+// therefore builds it — from the fixture in this repository, every time — instead
+// of trusting whatever happens to be on the machine.
+const BASH_DIR = "/tmp/bench-logs";
+
 function bashSandbox(ctx) {
-  const logs = "/tmp/bench-logs";
-  mkdirSync(logs, { recursive: true });
-  for (const name of readdirSync(join(ctx.fixtures, "logs"))) {
-    writeFileSync(join(logs, name), readFileSync(join(ctx.fixtures, "logs", name)));
+  const fixture = join(ctx.fixtures, "bench-logs");
+  if (!existsSync(fixture)) {
+    throw new Error(`missing bash fixture: ${fixture} (the grader cannot fabricate the input it claims to test)`);
   }
-  return "/";
+  rmSync(BASH_DIR, { recursive: true, force: true });
+  mkdirSync(BASH_DIR, { recursive: true });
+  for (const name of readdirSync(fixture)) {
+    copyFileSync(join(fixture, name), join(BASH_DIR, name));
+  }
+  // Run from a scratch directory: nothing about the verdict depends on cwd, and
+  // nothing the model wrote can land in the repository.
+  return mkdtempSync(join(tmpdir(), "bench-bash-"));
 }
 
 export const codeMerge = {
@@ -135,8 +146,13 @@ export const codeBash = {
   messages: () => [{ role: "user", content: PROMPT_BASH }],
   grade: (rec, ctx) => {
     const command = lastLine(rec.content);
-    const dir = bashSandbox(ctx);
-    const run = runBash({ command, cwd: dir, expected: BASH_EXPECTED });
+    const cwd = bashSandbox(ctx);
+    let run;
+    try {
+      run = runBash({ command, cwd, expected: BASH_EXPECTED });
+    } finally {
+      rmSync(cwd, { recursive: true, force: true });
+    }
     return {
       pass: run.pass,
       detail: run.pass ? "stdout matched" : `stdout=${JSON.stringify(run.output.slice(0, 160))}`,
