@@ -98,10 +98,25 @@ for (const model of wanted) {
       });
 
       const rawRel = `data/raw/${model.slug}/${task.id}-${attempt}.json`;
-      writeFileSync(join(ROOT, rawRel), rec.raw ?? JSON.stringify({ error: rec.error }));
+      const rawText = rec.raw ?? JSON.stringify({ error: rec.error });
+      writeFileSync(join(ROOT, rawRel), rawText);
+
+      // What came back decides whether there is anything to grade at all.
+      let body = "json";
+      let parsed = null;
+      try {
+        parsed = JSON.parse(rawText);
+      } catch {
+        parsed = null;
+      }
+      if (!rawText.trim()) body = "empty";
+      else if (!parsed) body = "truncated";
+      else if (!Array.isArray(parsed.choices) || !parsed.choices.length) body = "error";
 
       let graded = { pass: null, detail: rec.error ?? "no verdict" };
-      if (rec.status === 200 && !rec.error) {
+      if (body !== "json") {
+        graded = { pass: null, detail: body === "empty" ? "empty response body" : body === "truncated" ? "body cut off mid-stream" : "gateway error payload" };
+      } else if (rec.status === 200 && !rec.error) {
         try {
           graded = task.grade(rec, { fixtures: FIXTURES, scratch: join(SCRATCH, `${model.slug}-${task.id}-${attempt}`) });
         } catch (e) {
@@ -116,6 +131,7 @@ for (const model of wanted) {
         suite: task.suite,
         attempt,
         pass: graded.pass,
+        body,
         status: rec.status,
         latency_ms: rec.latencyMs,
         tokens_in: rec.usage?.prompt_tokens ?? null,

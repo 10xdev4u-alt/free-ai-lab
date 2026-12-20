@@ -1,11 +1,11 @@
-import { comply } from "./comply.mjs";
+import { complyCode, complyOk } from "./comply.mjs";
 import { codeTasks } from "./code.mjs";
 import { latencyLong, latencyShort } from "./latency.mjs";
 import { needle } from "./needle.mjs";
 import { toolCall } from "./tool.mjs";
 
 /** Suite a: cheap probes of responsiveness, format compliance and tool use. */
-export const SUITE_A = [latencyShort, latencyLong, comply, toolCall];
+export const SUITE_A = [latencyShort, latencyLong, complyOk, complyCode, toolCall];
 
 /** Suite b: tasks whose verdict comes from running the model's output. */
 export const SUITE_B = [...codeTasks, needle];

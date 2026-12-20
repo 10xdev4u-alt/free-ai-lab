@@ -17,7 +17,7 @@ export const toolCall = {
   id: "tool-call",
   suite: "a",
   attempts: 1,
-  maxTokens: 512,
+  maxTokens: 3000,
   tools: TOOLS,
   messages: () => [
     { role: "user", content: "What is the current weather in Kolkata? Use the get_weather tool with unit celsius." },

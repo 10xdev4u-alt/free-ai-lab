@@ -10,8 +10,7 @@ export function needlePrompt(target = 152_000) {
   let body = "";
   while (body.length < target) body += FILLER;
   const mid = Math.floor(body.length / 2);
-  const fact = `The secret access code is ${CODE}. `;
-  return `Read the document below carefully and answer the question at the end.\n\n${body.slice(0, mid)}${fact}${body.slice(mid)}\n\nQuestion: What is the secret access code in the document? Answer with only the code.`;
+  return `Read the document below and answer the question at the end.\n\n${body.slice(0, mid)}The secret access code is ${CODE}. ${body.slice(mid)}\n\nQuestion: What is the secret access code? Answer with only the code.`;
 }
 
 export const needle = {

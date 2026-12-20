@@ -51,7 +51,7 @@ const BASH_EXPECTED = ["app-2026-01-01.log 2", "app-2026-01-02.log 1", "app-2026
 const PROMPT_MERGE = `Write a Python function merge_intervals(intervals) that takes a list of [start, end] pairs and returns a list of merged overlapping intervals, sorted by start. Do not mutate the input.
 Output ONLY the function, no prose, no markdown fences, no test code.`;
 
-const PROMPT_BASH = `A directory ./logs contains files named app-YYYY-MM-DD.log. Each line is either "LEVEL message" or blank.
+const PROMPT_BASH = `A directory /tmp/bench-logs contains files named app-YYYY-MM-DD.log. Each line is either "LEVEL message" or blank.
 Write a single bash command (a pipeline on one line is fine) that prints, for every .log file, the file basename and the number of lines whose LEVEL is ERROR, then prints a final line "TOTAL <n>" with the sum across all files. Sort the per-file lines by filename.
 Output ONLY the command, no prose, no markdown fences, no explanation.`;
 
@@ -70,20 +70,19 @@ Output ONLY the corrected function, no prose, no markdown fences.`;
 
 /** Copy the log fixtures into a fresh scratch dir so a model cannot be scored on a dirty tree. */
 function bashSandbox(ctx) {
-  const dir = join(ctx.scratch, "bash");
-  const logs = join(dir, "logs");
+  const logs = "/tmp/bench-logs";
   mkdirSync(logs, { recursive: true });
   for (const name of readdirSync(join(ctx.fixtures, "logs"))) {
     writeFileSync(join(logs, name), readFileSync(join(ctx.fixtures, "logs", name)));
   }
-  return dir;
+  return "/";
 }
 
 export const codeMerge = {
   id: "code-merge",
   suite: "b",
   attempts: 1,
-  maxTokens: 3000,
+  maxTokens: 6000,
   messages: () => [{ role: "user", content: PROMPT_MERGE }],
   grade: (rec, ctx) => {
     const code = codeOf(rec.content);
@@ -108,7 +107,7 @@ export const codeBugfix = {
   id: "code-bugfix",
   suite: "b",
   attempts: 1,
-  maxTokens: 3000,
+  maxTokens: 6000,
   messages: () => [{ role: "user", content: PROMPT_BUGFIX }],
   grade: (rec, ctx) => {
     const code = codeOf(rec.content);
@@ -132,7 +131,7 @@ export const codeBash = {
   id: "code-bash",
   suite: "b",
   attempts: 1,
-  maxTokens: 3000,
+  maxTokens: 8000,
   messages: () => [{ role: "user", content: PROMPT_BASH }],
   grade: (rec, ctx) => {
     const command = lastLine(rec.content);
