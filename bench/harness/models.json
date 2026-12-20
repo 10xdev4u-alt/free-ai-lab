@@ -1,0 +1,15 @@
+{
+  "gateway": "http://127.0.0.1:3425/v1/chat/completions",
+  "captured_at": "2026-12-20T03:40:00Z",
+  "notes": "Model ids are exactly as the gateway listed them. The three freeai/auto/* rows are routers: they pick a backend per request, so a run can land on a different model than the previous one.",
+  "models": [
+    { "slug": "nemotron-3.5-lightning-free", "id": "freeai/cheaperinference/nemotron-3.5-lightning-free", "family": "cheaperinference", "label": "Nemotron 3.5 Lightning" },
+    { "slug": "beam-contributor", "id": "freeai/cheaperinference/beam-contributor", "family": "cheaperinference", "label": "Beam Contributor" },
+    { "slug": "subq-savant-1.4", "id": "freeai/cheaperinference/subq-savant-1.4", "family": "cheaperinference", "label": "SubQ Savant 1.4" },
+    { "slug": "glyph-cluster", "id": "freeai/cheaperinference/glyph-cluster", "family": "cheaperinference", "label": "Glyph Cluster" },
+    { "slug": "arrow-2.5", "id": "freeai/cheaperinference/arrow-2.5", "family": "cheaperinference", "label": "Arrow 2.5" },
+    { "slug": "auto-chat", "id": "freeai/auto/chat:free", "family": "auto-router", "label": "auto/chat (router)" },
+    { "slug": "auto-coding", "id": "freeai/auto/coding:free", "family": "auto-router", "label": "auto/coding (router)" },
+    { "slug": "auto-reasoning", "id": "freeai/auto/reasoning:free", "family": "auto-router", "label": "auto/reasoning (router)" }
+  ]
+}

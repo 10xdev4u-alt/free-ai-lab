@@ -1,0 +1,75 @@
+name: validate
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  data:
+    name: data contract
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: results.csv is what results.jsonl says
+        run: |
+          node bench/harness/to-csv.mjs
+          git diff --exit-code -- data/results.csv || {
+            echo "::error::data/results.csv is stale — run 'make csv' and commit the result"
+            exit 1
+          }
+
+      - name: every verdict is reproducible from data/raw
+        run: node bench/harness/regrade.mjs
+
+      - name: schema, matrix, raw coverage, CSV lint
+        run: node bench/harness/validate.mjs
+
+      - name: harness parses
+        run: |
+          for f in bench/harness/*.mjs bench/harness/lib/*.mjs bench/harness/tasks/*.mjs; do
+            node --check "$f"
+          done
+
+  graders:
+    name: grader calibration
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      # A known-good and a known-bad answer for every executed task: if these stop
+      # grading the way they should, every verdict downstream is suspect.
+      - name: known-good passes, known-bad fails
+        run: make test-graders
+
+  secrets:
+    name: no credentials
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: scan working tree and full history
+        run: |
+          set +e
+          PATTERN='fai_[A-Za-z0-9_-]{8,}|ak_[A-Za-z0-9_-]{8,}|ghp_[A-Za-z0-9]{8,}|sk-[A-Za-z0-9_-]{20,}|Bearer [A-Za-z0-9._~+/=-]{20,}'
+          hits=$(git grep -I -n -E "$PATTERN" $(git rev-list --all) -- 2>/dev/null)
+          if [ -n "$hits" ]; then
+            echo "$hits" | head -20
+            echo "::error::credential-shaped string found in history"
+            exit 1
+          fi
+          echo "clean"

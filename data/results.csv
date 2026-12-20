@@ -1,0 +1,127 @@
+model,task,suite,attempt,pass,status,latency_ms,tokens_in,tokens_out,reasoning_tokens,cost_usd,finish,substituted,run_at,raw,body,detail
+freeai/auto/chat:free,code-bash,b,1,false,200,69972,117,6434,,0,stop,false,2026-12-20T02:19:19.942Z,data/raw/auto-chat/code-bash-1.json,json,"stdout=""EXIT_ERR: bash: line 1: I: command not found\n"""
+freeai/auto/chat:free,code-bash,b,2,false,200,10956,2490,3,,0.001081,stop,false,2026-12-20T02:20:49.699Z,data/raw/auto-chat/code-bash-2.json,json,"stdout=""TOTAL 3"""
+freeai/auto/chat:free,code-bugfix,b,1,true,200,14823,139,1002,,0,stop,false,2026-12-20T02:19:05.086Z,data/raw/auto-chat/code-bugfix-1.json,json,5/5
+freeai/auto/chat:free,code-bugfix,b,2,true,200,12225,139,846,,0,stop,false,2026-12-20T02:20:37.415Z,data/raw/auto-chat/code-bugfix-2.json,json,5/5
+freeai/auto/chat:free,code-merge,b,1,true,200,14966,74,1288,,0,stop,false,2026-12-20T02:18:50.092Z,data/raw/auto-chat/code-merge-1.json,json,6/6
+freeai/auto/chat:free,code-merge,b,2,true,200,24393,74,2244,,0,stop,false,2026-12-20T02:20:12.998Z,data/raw/auto-chat/code-merge-2.json,json,6/6
+freeai/auto/chat:free,comply-code,a,1,true,200,7621,36,284,275,0,stop,false,2026-12-20T03:52:24.262Z,data/raw/auto-chat/comply-code-1.json,json,"got=""print(40+2)"""
+freeai/auto/chat:free,comply-ok,a,1,true,200,7022,24,215,212,0,stop,false,2026-12-20T03:52:17.235Z,data/raw/auto-chat/comply-ok-1.json,json,"got=""OK"""
+freeai/auto/chat:free,latency-long,a,1,true,200,31753,58,2756,,0,stop,false,2026-12-20T03:38:31.948Z,data/raw/auto-chat/latency-long-1.json,json,finish=stop words=1258 (target 700)
+freeai/auto/chat:free,latency-long,a,2,true,200,43039,58,4000,,0,length,false,2026-12-20T03:39:03.701Z,data/raw/auto-chat/latency-long-2.json,json,finish=length words=668 (target 700)
+freeai/auto/chat:free,latency-long,a,3,true,200,43687,58,3136,,0,stop,false,2026-12-20T03:39:46.742Z,data/raw/auto-chat/latency-long-3.json,json,finish=stop words=1240 (target 700)
+freeai/auto/chat:free,latency-short,a,1,true,200,8890,27,662,,0,stop,false,2026-12-20T03:38:04.388Z,data/raw/auto-chat/latency-short-1.json,json,finish=stop words=57 (floor 20)
+freeai/auto/chat:free,latency-short,a,2,true,200,10667,27,555,,0,stop,false,2026-12-20T03:38:13.279Z,data/raw/auto-chat/latency-short-2.json,json,finish=stop words=60 (floor 20)
+freeai/auto/chat:free,latency-short,a,3,true,200,8001,27,486,,0,stop,false,2026-12-20T03:38:23.946Z,data/raw/auto-chat/latency-short-3.json,json,finish=stop words=55 (floor 20)
+freeai/auto/chat:free,needle,b,1,true,200,7024,29143,177,,0,stop,false,2026-12-20T02:26:56.733Z,data/raw/auto-chat/needle-1.json,json,"prompt_tokens=29143 got=""ZEBRA-4471"""
+freeai/auto/chat:free,tool-call,a,1,true,200,6487,323,274,,0,tool_calls,false,2026-12-20T02:24:50.066Z,data/raw/auto-chat/tool-call-1.json,json,"get_weather({""city"":""Kolkata"",""unit"":""celsius""})"
+freeai/auto/coding:free,code-bash,b,1,true,200,58414,117,6572,,0,stop,false,2026-12-20T02:21:04.550Z,data/raw/auto-coding/code-bash-1.json,json,stdout matched
+freeai/auto/coding:free,code-bash,b,2,false,200,54211,117,6018,,0,stop,false,2026-12-20T02:21:29.093Z,data/raw/auto-coding/code-bash-2.json,json,"stdout=""app-2026-01-01.log 2\napp-2026-01-02.log 1\napp-2026-01-03.log \nTOTAL 0"""
+freeai/auto/coding:free,code-bugfix,b,1,true,200,16683,139,943,,0,stop,false,2026-12-20T02:20:47.829Z,data/raw/auto-coding/code-bugfix-1.json,json,5/5
+freeai/auto/coding:free,code-bugfix,b,2,true,200,13158,139,1127,,0,stop,false,2026-12-20T02:21:15.903Z,data/raw/auto-coding/code-bugfix-2.json,json,5/5
+freeai/auto/coding:free,code-merge,b,1,true,200,17770,74,1650,,0,stop,false,2026-12-20T02:20:29.938Z,data/raw/auto-coding/code-merge-1.json,json,6/6
+freeai/auto/coding:free,code-merge,b,2,true,200,15127,74,1324,,0,stop,false,2026-12-20T02:21:00.663Z,data/raw/auto-coding/code-merge-2.json,json,6/6
+freeai/auto/coding:free,comply-code,a,1,true,200,8662,36,229,220,0,stop,false,2026-12-20T03:52:38.474Z,data/raw/auto-coding/comply-code-1.json,json,"got=""print(40+2)"""
+freeai/auto/coding:free,comply-ok,a,1,true,200,6588,24,207,204,0,stop,false,2026-12-20T03:52:31.884Z,data/raw/auto-coding/comply-ok-1.json,json,"got=""OK"""
+freeai/auto/coding:free,latency-long,a,1,,0,150002,,,,,,,2026-12-20T03:41:19.190Z,data/raw/auto-coding/latency-long-1.json,error,gateway error payload
+freeai/auto/coding:free,latency-long,a,2,true,200,45254,58,4000,,0,length,false,2026-12-20T03:43:49.192Z,data/raw/auto-coding/latency-long-2.json,json,finish=length words=972 (target 700)
+freeai/auto/coding:free,latency-long,a,3,,502,38166,,,,,,,2026-12-20T03:44:34.447Z,data/raw/auto-coding/latency-long-3.json,error,gateway error payload
+freeai/auto/coding:free,latency-short,a,1,true,200,11028,27,726,,0,stop,false,2026-12-20T03:40:30.430Z,data/raw/auto-coding/latency-short-1.json,json,finish=stop words=61 (floor 20)
+freeai/auto/coding:free,latency-short,a,2,true,200,26979,27,627,,0,stop,false,2026-12-20T03:40:41.459Z,data/raw/auto-coding/latency-short-2.json,json,finish=stop words=52 (floor 20)
+freeai/auto/coding:free,latency-short,a,3,true,200,10749,27,704,,0,stop,false,2026-12-20T03:41:08.439Z,data/raw/auto-coding/latency-short-3.json,json,finish=stop words=58 (floor 20)
+freeai/auto/coding:free,needle,b,1,true,200,8001,29143,287,,0,stop,false,2026-12-20T02:27:03.759Z,data/raw/auto-coding/needle-1.json,json,"prompt_tokens=29143 got=""ZEBRA-4471"""
+freeai/auto/coding:free,tool-call,a,1,true,200,7154,323,262,,0,tool_calls,false,2026-12-20T02:24:56.553Z,data/raw/auto-coding/tool-call-1.json,json,"get_weather({""city"":""Kolkata"",""unit"":""celsius""})"
+freeai/auto/reasoning:free,code-bash,b,1,false,200,69065,117,4840,,0,stop,false,2026-12-20T02:22:30.692Z,data/raw/auto-reasoning/code-bash-1.json,json,"stdout=""TOTAL 0"""
+freeai/auto/reasoning:free,code-bash,b,2,false,200,76821,117,7696,,0,stop,false,2026-12-20T02:22:48.097Z,data/raw/auto-reasoning/code-bash-2.json,json,"stdout=""TOTAL 3"""
+freeai/auto/reasoning:free,code-bugfix,b,1,true,200,14363,139,922,,0,stop,false,2026-12-20T02:22:16.303Z,data/raw/auto-reasoning/code-bugfix-1.json,json,5/5
+freeai/auto/reasoning:free,code-bugfix,b,2,true,200,16951,139,1223,,0,stop,false,2026-12-20T02:22:31.118Z,data/raw/auto-reasoning/code-bugfix-2.json,json,5/5
+freeai/auto/reasoning:free,code-merge,b,1,false,200,13272,74,1132,,0,stop,false,2026-12-20T02:22:02.999Z,data/raw/auto-reasoning/code-merge-1.json,json,no merge_intervals function in the reply
+freeai/auto/reasoning:free,code-merge,b,2,true,200,7790,2478,3,,0.001076,stop,false,2026-12-20T02:22:23.326Z,data/raw/auto-reasoning/code-merge-2.json,json,6/6
+freeai/auto/reasoning:free,comply-code,a,1,true,200,6120,36,290,281,0,stop,false,2026-12-20T03:52:52.910Z,data/raw/auto-reasoning/comply-code-1.json,json,"got=""print(40+2)"""
+freeai/auto/reasoning:free,comply-ok,a,1,true,200,5764,24,137,134,0,stop,false,2026-12-20T03:52:47.143Z,data/raw/auto-reasoning/comply-ok-1.json,json,"got=""OK"""
+freeai/auto/reasoning:free,latency-long,a,1,true,200,32922,58,2766,,0,stop,false,2026-12-20T03:45:47.438Z,data/raw/auto-reasoning/latency-long-1.json,json,finish=stop words=1317 (target 700)
+freeai/auto/reasoning:free,latency-long,a,2,true,200,35262,58,2974,,0,stop,false,2026-12-20T03:46:20.361Z,data/raw/auto-reasoning/latency-long-2.json,json,finish=stop words=1330 (target 700)
+freeai/auto/reasoning:free,latency-long,a,3,true,200,32466,58,2335,,0,stop,false,2026-12-20T03:46:55.624Z,data/raw/auto-reasoning/latency-long-3.json,json,finish=stop words=1214 (target 700)
+freeai/auto/reasoning:free,latency-short,a,1,true,200,11154,27,589,,0,stop,false,2026-12-20T03:45:12.614Z,data/raw/auto-reasoning/latency-short-1.json,json,finish=stop words=58 (floor 20)
+freeai/auto/reasoning:free,latency-short,a,2,true,200,11483,27,721,,0,stop,false,2026-12-20T03:45:23.776Z,data/raw/auto-reasoning/latency-short-2.json,json,finish=stop words=61 (floor 20)
+freeai/auto/reasoning:free,latency-short,a,3,true,200,12176,27,647,,0,stop,false,2026-12-20T03:45:35.260Z,data/raw/auto-reasoning/latency-short-3.json,json,finish=stop words=53 (floor 20)
+freeai/auto/reasoning:free,needle,b,1,true,200,9030,29143,296,,0,stop,false,2026-12-20T02:27:11.762Z,data/raw/auto-reasoning/needle-1.json,json,"prompt_tokens=29143 got=""ZEBRA-4471"""
+freeai/auto/reasoning:free,tool-call,a,1,true,200,70908,323,208,,0,tool_calls,false,2026-12-20T02:25:03.708Z,data/raw/auto-reasoning/tool-call-1.json,json,"get_weather({""city"":""Kolkata"",""unit"":""celsius""})"
+freeai/cheaperinference/arrow-2.5,code-bash,b,1,,200,11720,2490,10,,0.001219,stop,,2026-12-20T02:18:38.362Z,data/raw/arrow-2.5/code-bash-1.json,error,gateway error payload
+freeai/cheaperinference/arrow-2.5,code-bash,b,2,false,502,72203,,,,,,false,2026-12-20T02:19:00.786Z,data/raw/arrow-2.5/code-bash-2.json,json,"stdout=""EXIT_ERR: awk: cmd. line:1: BEGIN { RS=\""\\0\"" } { file=$0; cmd=\""grep -c ^ERROR\nawk: cmd. line:1:                                  ^ unterminated string\n"""
+freeai/cheaperinference/arrow-2.5,code-bugfix,b,1,true,200,9561,2497,3,,0.009947,stop,false,2026-12-20T02:18:28.801Z,data/raw/arrow-2.5/code-bugfix-1.json,json,5/5
+freeai/cheaperinference/arrow-2.5,code-bugfix,b,2,false,200,17787,139,1285,,0,stop,false,2026-12-20T02:18:42.975Z,data/raw/arrow-2.5/code-bugfix-2.json,json,no running_max function in the reply
+freeai/cheaperinference/arrow-2.5,code-merge,b,1,false,200,16612,74,1474,,0,stop,false,2026-12-20T02:18:12.162Z,data/raw/arrow-2.5/code-merge-1.json,json,no merge_intervals function in the reply
+freeai/cheaperinference/arrow-2.5,code-merge,b,2,true,200,11801,2478,4,,0.009892,stop,false,2026-12-20T02:18:31.174Z,data/raw/arrow-2.5/code-merge-2.json,json,6/6
+freeai/cheaperinference/arrow-2.5,comply-code,a,1,true,200,6605,2468,2,0,0.001052,stop,false,2026-12-20T03:52:10.629Z,data/raw/arrow-2.5/comply-code-1.json,json,"got=""print(40+2)"""
+freeai/cheaperinference/arrow-2.5,comply-ok,a,1,true,200,7336,2464,2,0,0.00105,stop,false,2026-12-20T03:52:03.292Z,data/raw/arrow-2.5/comply-ok-1.json,json,"got=""OK"""
+freeai/cheaperinference/arrow-2.5,latency-long,a,1,false,200,6775,2474,6,,0.008553,stop,false,2026-12-20T03:37:40.975Z,data/raw/arrow-2.5/latency-long-1.json,json,finish=stop words=41 (target 700)
+freeai/cheaperinference/arrow-2.5,latency-long,a,2,false,200,7419,2474,5,,0.000961,stop,false,2026-12-20T03:37:47.753Z,data/raw/arrow-2.5/latency-long-2.json,json,finish=stop words=36 (target 700)
+freeai/cheaperinference/arrow-2.5,latency-long,a,3,false,200,9209,2474,3,,0.000927,stop,false,2026-12-20T03:37:55.178Z,data/raw/arrow-2.5/latency-long-3.json,json,finish=stop words=17 (target 700)
+freeai/cheaperinference/arrow-2.5,latency-short,a,1,true,200,7124,2465,5,,0.008505,stop,false,2026-12-20T03:37:20.586Z,data/raw/arrow-2.5/latency-short-1.json,json,finish=stop words=36 (floor 20)
+freeai/cheaperinference/arrow-2.5,latency-short,a,2,true,200,5875,2465,6,,0.000975,stop,false,2026-12-20T03:37:27.711Z,data/raw/arrow-2.5/latency-short-2.json,json,finish=stop words=41 (floor 20)
+freeai/cheaperinference/arrow-2.5,latency-short,a,3,true,200,7387,2465,6,,0.000975,stop,false,2026-12-20T03:37:33.587Z,data/raw/arrow-2.5/latency-short-3.json,json,finish=stop words=42 (floor 20)
+freeai/cheaperinference/arrow-2.5,needle,b,1,true,200,7510,8427,2,,0.03341,stop,false,2026-12-20T02:26:49.221Z,data/raw/arrow-2.5/needle-1.json,json,"prompt_tokens=8427 got=""ZEBRA-4471"""
+freeai/cheaperinference/arrow-2.5,tool-call,a,1,true,200,6954,2441,2,,0.009705,tool_calls,false,2026-12-20T02:24:43.110Z,data/raw/arrow-2.5/tool-call-1.json,json,"get_weather({""city"":""Kolkata"",""unit"":""celsius""})"
+freeai/cheaperinference/beam-contributor,code-bash,b,1,true,200,16802,142,2230,,0,stop,false,2026-12-20T02:14:46.526Z,data/raw/beam-contributor/code-bash-1.json,json,stdout matched
+freeai/cheaperinference/beam-contributor,code-bash,b,2,true,200,14837,142,2120,,0,stop,false,2026-12-20T02:15:59.110Z,data/raw/beam-contributor/code-bash-2.json,json,stdout matched
+freeai/cheaperinference/beam-contributor,code-bugfix,b,1,true,200,41982,166,196,,0,stop,false,2026-12-20T02:14:04.506Z,data/raw/beam-contributor/code-bugfix-1.json,json,5/5
+freeai/cheaperinference/beam-contributor,code-bugfix,b,2,true,200,7067,166,185,,0,stop,false,2026-12-20T02:15:52.010Z,data/raw/beam-contributor/code-bugfix-2.json,json,5/5
+freeai/cheaperinference/beam-contributor,code-merge,b,1,true,200,20244,101,481,,0,stop,false,2026-12-20T02:13:44.223Z,data/raw/beam-contributor/code-merge-1.json,json,6/6
+freeai/cheaperinference/beam-contributor,code-merge,b,2,true,200,10209,101,574,,0,stop,false,2026-12-20T02:15:41.775Z,data/raw/beam-contributor/code-merge-2.json,json,6/6
+freeai/cheaperinference/beam-contributor,comply-code,a,1,true,200,5369,65,39,31,0,stop,false,2026-12-20T03:51:30.735Z,data/raw/beam-contributor/comply-code-1.json,json,"got=""print(40+2)"""
+freeai/cheaperinference/beam-contributor,comply-ok,a,1,true,200,4866,54,26,20,0,stop,false,2026-12-20T03:51:25.867Z,data/raw/beam-contributor/comply-ok-1.json,json,"got=""OK"""
+freeai/cheaperinference/beam-contributor,latency-long,a,1,true,200,12975,89,2016,,0,stop,false,2026-12-20T02:31:01.878Z,data/raw/beam-contributor/latency-long-1.json,json,finish=stop words=560 (target 700)
+freeai/cheaperinference/beam-contributor,latency-long,a,2,true,200,20165,89,3482,,0,stop,false,2026-12-20T02:31:14.855Z,data/raw/beam-contributor/latency-long-2.json,json,finish=stop words=571 (target 700)
+freeai/cheaperinference/beam-contributor,latency-long,a,3,true,200,15491,89,2831,,0,stop,false,2026-12-20T02:31:35.022Z,data/raw/beam-contributor/latency-long-3.json,json,finish=stop words=656 (target 700)
+freeai/cheaperinference/beam-contributor,latency-short,a,1,true,200,4751,57,173,,0,stop,false,2026-12-20T02:30:45.925Z,data/raw/beam-contributor/latency-short-1.json,json,finish=stop words=44 (floor 20)
+freeai/cheaperinference/beam-contributor,latency-short,a,2,true,200,5112,57,133,,0,stop,false,2026-12-20T02:30:50.677Z,data/raw/beam-contributor/latency-short-2.json,json,finish=stop words=38 (floor 20)
+freeai/cheaperinference/beam-contributor,latency-short,a,3,true,200,6088,57,233,,0,stop,false,2026-12-20T02:30:55.790Z,data/raw/beam-contributor/latency-short-3.json,json,finish=stop words=41 (floor 20)
+freeai/cheaperinference/beam-contributor,needle,b,1,true,200,6386,27850,69,,0,stop,false,2026-12-20T02:26:25.715Z,data/raw/beam-contributor/needle-1.json,json,"prompt_tokens=27850 got=""ZEBRA-4471"""
+freeai/cheaperinference/beam-contributor,tool-call,a,1,true,200,4681,104,66,,0,tool_calls,false,2026-12-20T02:24:22.989Z,data/raw/beam-contributor/tool-call-1.json,json,"get_weather({""city"":""Kolkata"",""unit"":""celsius""})"
+freeai/cheaperinference/glyph-cluster,code-bash,b,1,true,200,38638,238,1892,,0,stop,false,2026-12-20T02:17:52.524Z,data/raw/glyph-cluster/code-bash-1.json,json,stdout matched
+freeai/cheaperinference/glyph-cluster,code-bash,b,2,true,200,7887,238,120,,0,stop,false,2026-12-20T02:18:04.259Z,data/raw/glyph-cluster/code-bash-2.json,json,stdout matched
+freeai/cheaperinference/glyph-cluster,code-bugfix,b,1,true,200,6830,262,65,,0,stop,false,2026-12-20T02:17:45.668Z,data/raw/glyph-cluster/code-bugfix-1.json,json,5/5
+freeai/cheaperinference/glyph-cluster,code-bugfix,b,2,true,200,6834,262,65,,0,stop,false,2026-12-20T02:17:57.389Z,data/raw/glyph-cluster/code-bugfix-2.json,json,5/5
+freeai/cheaperinference/glyph-cluster,code-merge,b,1,true,200,22244,198,668,,0,stop,false,2026-12-20T02:17:23.400Z,data/raw/glyph-cluster/code-merge-1.json,json,6/6
+freeai/cheaperinference/glyph-cluster,code-merge,b,2,true,200,18100,198,714,,0,stop,false,2026-12-20T02:17:39.262Z,data/raw/glyph-cluster/code-merge-2.json,json,6/6
+freeai/cheaperinference/glyph-cluster,comply-code,a,1,true,200,10318,36,338,329,0,stop,false,2026-12-20T03:51:52.972Z,data/raw/glyph-cluster/comply-code-1.json,json,"got=""print(40+2)"""
+freeai/cheaperinference/glyph-cluster,comply-ok,a,1,true,200,6531,150,25,13,0,stop,false,2026-12-20T03:51:46.436Z,data/raw/glyph-cluster/comply-ok-1.json,json,"got=""OK"""
+freeai/cheaperinference/glyph-cluster,latency-long,a,1,true,200,49227,58,4000,,0,length,false,2026-12-20T03:34:04.965Z,data/raw/glyph-cluster/latency-long-1.json,json,finish=length words=650 (target 700)
+freeai/cheaperinference/glyph-cluster,latency-long,a,2,true,200,49442,58,3878,,0,stop,false,2026-12-20T03:34:54.196Z,data/raw/glyph-cluster/latency-long-2.json,json,finish=stop words=1116 (target 700)
+freeai/cheaperinference/glyph-cluster,latency-long,a,3,,200,96945,,,,,,,2026-12-20T03:35:43.640Z,data/raw/glyph-cluster/latency-long-3.json,truncated,body cut off mid-stream
+freeai/cheaperinference/glyph-cluster,latency-short,a,1,true,200,9929,152,254,,0,stop,false,2026-12-20T02:33:54.524Z,data/raw/glyph-cluster/latency-short-1.json,json,finish=stop words=41 (floor 20)
+freeai/cheaperinference/glyph-cluster,latency-short,a,2,true,200,10002,152,238,,0,stop,false,2026-12-20T02:34:04.453Z,data/raw/glyph-cluster/latency-short-2.json,json,finish=stop words=48 (floor 20)
+freeai/cheaperinference/glyph-cluster,latency-short,a,3,,200,11618,152,360,,0,stop,,2026-12-20T02:34:14.456Z,data/raw/glyph-cluster/latency-short-3.json,empty,empty response body
+freeai/cheaperinference/glyph-cluster,needle,b,1,true,200,7198,27944,19,,0,stop,false,2026-12-20T02:26:42.022Z,data/raw/glyph-cluster/needle-1.json,json,"prompt_tokens=27944 got=""ZEBRA-4471"""
+freeai/cheaperinference/glyph-cluster,tool-call,a,1,true,200,8435,217,113,,0,tool_calls,false,2026-12-20T02:24:34.673Z,data/raw/glyph-cluster/tool-call-1.json,json,"get_weather({""city"":""Kolkata"",""unit"":""celsius""})"
+freeai/cheaperinference/nemotron-3.5-lightning-free,code-bash,b,1,false,200,52304,2490,3,,0.009919,stop,false,2026-12-20T02:12:51.912Z,data/raw/nemotron-3.5-lightning-free/code-bash-1.json,json,"stdout=""EXIT_ERR: bash: line 1: I: command not found\n"""
+freeai/cheaperinference/nemotron-3.5-lightning-free,code-bash,b,2,,0,150015,,,,,,,2026-12-20T02:13:11.746Z,data/raw/nemotron-3.5-lightning-free/code-bash-2.json,error,gateway error payload
+freeai/cheaperinference/nemotron-3.5-lightning-free,code-bugfix,b,1,true,200,48355,139,2208,,0,stop,false,2026-12-20T02:12:03.531Z,data/raw/nemotron-3.5-lightning-free/code-bugfix-1.json,json,5/5
+freeai/cheaperinference/nemotron-3.5-lightning-free,code-merge,b,1,true,200,23432,74,1340,,0,stop,false,2026-12-20T02:11:40.048Z,data/raw/nemotron-3.5-lightning-free/code-merge-1.json,json,6/6
+freeai/cheaperinference/nemotron-3.5-lightning-free,comply-code,a,1,true,200,6384,36,223,214,0,stop,false,2026-12-20T03:51:19.478Z,data/raw/nemotron-3.5-lightning-free/comply-code-1.json,json,"got=""print(40+2)"""
+freeai/cheaperinference/nemotron-3.5-lightning-free,comply-ok,a,1,true,200,7236,2464,2,0,0.000978,stop,false,2026-12-20T03:51:12.236Z,data/raw/nemotron-3.5-lightning-free/comply-ok-1.json,json,"got=""OK"""
+freeai/cheaperinference/nemotron-3.5-lightning-free,latency-long,a,1,true,200,103844,58,4000,,0,length,false,2026-12-20T02:27:50.500Z,data/raw/nemotron-3.5-lightning-free/latency-long-1.json,json,finish=length words=815 (target 700)
+freeai/cheaperinference/nemotron-3.5-lightning-free,latency-long,a,2,true,200,31192,58,2873,,0,stop,false,2026-12-20T02:29:34.366Z,data/raw/nemotron-3.5-lightning-free/latency-long-2.json,json,finish=stop words=1309 (target 700)
+freeai/cheaperinference/nemotron-3.5-lightning-free,latency-long,a,3,true,200,40364,58,3070,,0,stop,false,2026-12-20T02:30:05.559Z,data/raw/nemotron-3.5-lightning-free/latency-long-3.json,json,finish=stop words=1256 (target 700)
+freeai/cheaperinference/nemotron-3.5-lightning-free,latency-short,a,1,true,200,7409,27,477,,0,stop,false,2026-12-20T02:27:24.443Z,data/raw/nemotron-3.5-lightning-free/latency-short-1.json,json,finish=stop words=61 (floor 20)
+freeai/cheaperinference/nemotron-3.5-lightning-free,latency-short,a,2,true,200,8957,27,625,,0,stop,false,2026-12-20T02:27:31.857Z,data/raw/nemotron-3.5-lightning-free/latency-short-2.json,json,finish=stop words=54 (floor 20)
+freeai/cheaperinference/nemotron-3.5-lightning-free,latency-short,a,3,true,200,9682,27,636,,0,stop,false,2026-12-20T02:27:40.816Z,data/raw/nemotron-3.5-lightning-free/latency-short-3.json,json,finish=stop words=54 (floor 20)
+freeai/cheaperinference/nemotron-3.5-lightning-free,needle,b,1,true,200,11030,29143,341,,0,stop,false,2026-12-20T02:26:14.683Z,data/raw/nemotron-3.5-lightning-free/needle-1.json,json,"prompt_tokens=29143 got=""ZEBRA-4471"""
+freeai/cheaperinference/nemotron-3.5-lightning-free,tool-call,a,1,true,200,6789,323,54,,0,tool_calls,false,2026-12-20T02:24:16.197Z,data/raw/nemotron-3.5-lightning-free/tool-call-1.json,json,"get_weather({""city"":""Kolkata"",""unit"":""celsius""})"
+freeai/cheaperinference/subq-savant-1.4,code-bash,b,1,true,200,126880,130,1829,,0,stop,false,2026-12-20T02:15:32.359Z,data/raw/subq-savant-1.4/code-bash-1.json,json,stdout matched
+freeai/cheaperinference/subq-savant-1.4,code-bash,b,2,true,200,50411,130,1161,,0,stop,false,2026-12-20T02:16:32.970Z,data/raw/subq-savant-1.4/code-bash-2.json,json,stdout matched
+freeai/cheaperinference/subq-savant-1.4,code-bugfix,b,1,true,200,7244,153,146,,0,stop,false,2026-12-20T02:15:25.088Z,data/raw/subq-savant-1.4/code-bugfix-1.json,json,5/5
+freeai/cheaperinference/subq-savant-1.4,code-bugfix,b,2,true,200,6336,153,82,,0,stop,false,2026-12-20T02:16:26.609Z,data/raw/subq-savant-1.4/code-bugfix-2.json,json,5/5
+freeai/cheaperinference/subq-savant-1.4,code-merge,b,1,true,200,21517,88,281,,0,stop,false,2026-12-20T02:15:03.357Z,data/raw/subq-savant-1.4/code-merge-1.json,json,6/6
+freeai/cheaperinference/subq-savant-1.4,code-merge,b,2,true,200,12606,88,215,,0,stop,false,2026-12-20T02:16:13.979Z,data/raw/subq-savant-1.4/code-merge-2.json,json,6/6
+freeai/cheaperinference/subq-savant-1.4,comply-code,a,1,true,200,5520,48,30,22,0,stop,false,2026-12-20T03:51:40.914Z,data/raw/subq-savant-1.4/comply-code-1.json,json,"got=""print(40+2)"""
+freeai/cheaperinference/subq-savant-1.4,comply-ok,a,1,true,200,4802,38,3,0,0,stop,false,2026-12-20T03:51:36.107Z,data/raw/subq-savant-1.4/comply-ok-1.json,json,"got=""OK"""
+freeai/cheaperinference/subq-savant-1.4,latency-long,a,1,true,200,29343,71,1317,,0,stop,false,2026-12-20T02:32:11.000Z,data/raw/subq-savant-1.4/latency-long-1.json,json,finish=stop words=713 (target 700)
+freeai/cheaperinference/subq-savant-1.4,latency-long,a,2,true,200,49466,71,2831,,0,stop,false,2026-12-20T02:32:40.344Z,data/raw/subq-savant-1.4/latency-long-2.json,json,finish=stop words=803 (target 700)
+freeai/cheaperinference/subq-savant-1.4,latency-long,a,3,true,200,24712,71,1061,,0,stop,false,2026-12-20T02:33:29.811Z,data/raw/subq-savant-1.4/latency-long-3.json,json,finish=stop words=657 (target 700)
+freeai/cheaperinference/subq-savant-1.4,latency-short,a,1,true,200,6853,40,116,,0,stop,false,2026-12-20T02:31:50.514Z,data/raw/subq-savant-1.4/latency-short-1.json,json,finish=stop words=78 (floor 20)
+freeai/cheaperinference/subq-savant-1.4,latency-short,a,2,true,200,6111,40,99,,0,stop,false,2026-12-20T02:31:57.368Z,data/raw/subq-savant-1.4/latency-short-2.json,json,finish=stop words=72 (floor 20)
+freeai/cheaperinference/subq-savant-1.4,latency-short,a,3,true,200,7520,40,90,,0,stop,false,2026-12-20T02:32:03.480Z,data/raw/subq-savant-1.4/latency-short-3.json,json,finish=stop words=60 (floor 20)
+freeai/cheaperinference/subq-savant-1.4,needle,b,1,true,200,9916,27902,33,,0,stop,false,2026-12-20T02:26:32.104Z,data/raw/subq-savant-1.4/needle-1.json,json,"prompt_tokens=27902 got=""ZEBRA-4471"""
+freeai/cheaperinference/subq-savant-1.4,tool-call,a,1,true,200,7001,329,75,,0,tool_calls,false,2026-12-20T02:24:27.671Z,data/raw/subq-savant-1.4/tool-call-1.json,json,"get_weather({""city"":""Kolkata"",""unit"":""celsius""})"

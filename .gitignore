@@ -1,10 +1,8 @@
-# scratch from a local run — never part of the record
 data/.scratch/
 node_modules/
 *.log
 .DS_Store
 .run.log
 
-# the models' replies can be large; keep them, but don't let an editor spray backups
 *.swp
 *~
