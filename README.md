@@ -37,8 +37,10 @@ them is preserved as evidence rather than quietly dropped.
 ## The matrix
 
 Passed / graded per cell. Three attempts for each latency probe, one for
-everything else; `·` is a cell that produced no gradeable reply and is counted
-separately in the by-task table.
+everything else — except `merge`, `bash` and `bugfix`, which were run twice for
+seven of the eight models. A `·` would mean no gradeable reply at all; the cells
+that lost an attempt to an empty or truncated body show it in the counts instead
+(`2/2` from three attempts, for instance).
 
 <!-- matrix:start -->
 | model | short | long | ok | line | tool | merge | bash | bugfix | needle | short p50 | long p50 | tok/s | cost |
