@@ -1,0 +1,1 @@
+{"error":{"code":null,"message":"freeai: an empty reply (the model answered nothing; try again) — cut at its length, the whole output spent on reasoning (the request's limit was 8000 tokens: raise max_tokens in the agent, or ask for less reasoning)","param":null,"type":"api_error"}}

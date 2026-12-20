@@ -1,0 +1,254 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/10xdev4u-alt/free-ai-lab/data/schema.json",
+  "title": "free-ai-lab benchmark record",
+  "description": "One row of data/results.jsonl: exactly one request to one model, with the verdict a grader reached from the stored raw response.",
+  "type": "object",
+  "required": [
+    "model",
+    "slug",
+    "task",
+    "suite",
+    "attempt",
+    "pass",
+    "status",
+    "latency_ms",
+    "run_at",
+    "raw"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "model": {
+      "type": "string",
+      "pattern": "^[a-z0-9._-]+(/[A-Za-z0-9._:-]+)+$"
+    },
+    "slug": {
+      "type": "string",
+      "pattern": "^[a-z0-9][a-z0-9._-]*$"
+    },
+    "task": {
+      "type": "string",
+      "enum": [
+        "latency-short",
+        "latency-long",
+        "comply-ok",
+        "comply-code",
+        "tool-call",
+        "code-merge",
+        "code-bash",
+        "code-bugfix",
+        "needle"
+      ]
+    },
+    "suite": {
+      "type": "string",
+      "enum": [
+        "a",
+        "b"
+      ],
+      "description": "a = cheap probes; b = tasks decided by executing the model's output."
+    },
+    "attempt": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "pass": {
+      "type": [
+        "boolean",
+        "null"
+      ],
+      "description": "null means inconclusive: the request never produced a gradeable reply."
+    },
+    "status": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 599
+    },
+    "latency_ms": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "tokens_in": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 0
+    },
+    "tokens_out": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 0
+    },
+    "reasoning_tokens": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 0
+    },
+    "cost_usd": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "minimum": 0,
+      "description": "usage.cost as reported by the gateway. Non-zero on rows the vendor calls free."
+    },
+    "finish": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "returned_model": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "substituted": {
+      "type": [
+        "boolean",
+        "null"
+      ]
+    },
+    "detail": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "error": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "run_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "raw": {
+      "type": "string",
+      "pattern": "^data/raw/[a-z0-9][a-z0-9._-]*/[a-z0-9-]+-[0-9]+\\.json$"
+    },
+    "body": {
+      "type": "string",
+      "enum": [
+        "json",
+        "error",
+        "empty",
+        "truncated"
+      ],
+      "description": "What the gateway actually returned: a chat completion, an error payload, nothing, or a body cut off mid-stream. Only 'json' can carry a verdict."
+    }
+  },
+  "$defs": {
+    "rawResponse": {
+      "title": "Untouched gateway response body",
+      "type": "object",
+      "anyOf": [
+        {
+          "required": [
+            "choices"
+          ]
+        },
+        {
+          "required": [
+            "error"
+          ]
+        }
+      ],
+      "properties": {
+        "id": {
+          "type": "string"
+        },
+        "object": {
+          "type": "string"
+        },
+        "model": {
+          "type": "string"
+        },
+        "choices": {
+          "type": "array",
+          "minItems": 0,
+          "items": {
+            "type": "object",
+            "properties": {
+              "index": {
+                "type": "integer"
+              },
+              "finish_reason": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "message": {
+                "type": "object",
+                "properties": {
+                  "role": {
+                    "type": "string"
+                  },
+                  "content": {
+                    "type": [
+                      "string",
+                      "null"
+                    ]
+                  },
+                  "reasoning": {
+                    "type": [
+                      "string",
+                      "null"
+                    ]
+                  },
+                  "reasoning_content": {
+                    "type": [
+                      "string",
+                      "null"
+                    ]
+                  },
+                  "tool_calls": {
+                    "type": [
+                      "array",
+                      "null"
+                    ]
+                  }
+                }
+              }
+            }
+          }
+        },
+        "usage": {
+          "type": "object",
+          "properties": {
+            "prompt_tokens": {
+              "type": "integer"
+            },
+            "completion_tokens": {
+              "type": "integer"
+            },
+            "total_tokens": {
+              "type": "integer"
+            },
+            "cost": {
+              "type": "number"
+            },
+            "completion_tokens_details": {
+              "type": "object",
+              "properties": {
+                "reasoning_tokens": {
+                  "type": "integer"
+                }
+              }
+            }
+          }
+        },
+        "error": {}
+      }
+    }
+  }
+}

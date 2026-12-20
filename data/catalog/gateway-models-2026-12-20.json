@@ -1,0 +1,2611 @@
+{
+  "data": [
+    {
+      "created": 0,
+      "created_at": "2025-01-01T00:00:00Z",
+      "display_name": "otter-alpha",
+      "id": "empero/otter-alpha",
+      "magpie_label": "otter-alpha \u00b7 empero",
+      "native_endpoints": [
+        "/v1/chat/completions"
+      ],
+      "object": "model",
+      "owned_by": "empero",
+      "reasoning": false,
+      "reasoning_levels": [],
+      "supported_parameters": [
+        "tools",
+        "tool_choice"
+      ],
+      "supported_reasoning_levels": [],
+      "tool_call": true,
+      "type": "model"
+    },
+    {
+      "context_length": 262144,
+      "context_window": 262144,
+      "created": 0,
+      "created_at": "2025-01-01T00:00:00Z",
+      "display_name": "junmo-k/GLM-5.3-Flash-FP4-Local-Piecrust-Abliterated-MLX",
+      "id": "bitllm/junmo-k/GLM-5.3-Flash-FP4-Local-Piecrust-Abliterated-MLX",
+      "magpie_label": "junmo-k/GLM-5.3-Flash-FP4-Local-Piecrust-Abliterated-MLX \u00b7 bitllm",
+      "max_input_tokens": 262144,
+      "max_output_tokens": 32768,
+      "native_endpoints": [
+        "/v1/chat/completions"
+      ],
+      "object": "model",
+      "owned_by": "bitllm",
+      "pricing": {
+        "completion": "0",
+        "prompt": "0"
+      },
+      "reasoning": false,
+      "reasoning_levels": [],
+      "supported_parameters": [
+        "tools",
+        "tool_choice"
+      ],
+      "supported_reasoning_levels": [],
+      "tool_call": true,
+      "type": "model"
+    },
+    {
+      "context_length": 32768,
+      "context_window": 32768,
+      "created": 0,
+      "created_at": "2025-01-01T00:00:00Z",
+      "display_name": "drex-router",
+      "id": "bitllm/drex-router",
+      "magpie_label": "drex-router \u00b7 bitllm",
+      "max_input_tokens": 32768,
+      "max_output_tokens": 8192,
+      "native_endpoints": [
+        "/v1/chat/completions"
+      ],
+      "object": "model",
+      "owned_by": "bitllm",
+      "pricing": {
+        "completion": "0",
+        "prompt": "0"
+      },
+      "reasoning": false,
+      "reasoning_levels": [],
+      "supported_parameters": [
+        "tools",
+        "tool_choice"
+      ],
+      "supported_reasoning_levels": [],
+      "tool_call": true,
+      "type": "model"
+    },
+    {
+      "context_length": 32000,
+      "context_window": 32000,
+      "created": 0,
+      "created_at": "2025-01-01T00:00:00Z",
+      "display_name": "something",
+      "id": "bitllm/something",
+      "magpie_label": "something \u00b7 bitllm",
+      "max_input_tokens": 32000,
+      "native_endpoints": [
+        "/v1/chat/completions"
+      ],
+      "object": "model",
+      "owned_by": "bitllm",
+      "pricing": {
+        "completion": "0",
+        "prompt": "0"
+      },
+      "reasoning": false,
+      "reasoning_levels": [],
+      "supported_parameters": [
+        "tools",
+        "tool_choice"
+      ],
+      "supported_reasoning_levels": [],
+      "tool_call": true,
+      "type": "model"
+    },
+    {
+      "context_length": 1048576,
+      "context_window": 1048576,
+      "created": 0,
+      "created_at": "2025-01-01T00:00:00Z",
+      "display_name": "DeepSeek V4.1 Flash",
+      "id": "freepi/deepseek-v4.1-flash",
+      "magpie_label": "DeepSeek V4.1 Flash \u00b7 freepi",
+      "max_input_tokens": 1048576,
+      "max_output_tokens": 384000,
+      "modalities": {
+        "input": [
+          "text",
+          "image"
+        ]
+      },
+      "native_endpoints": [
+        "/v1/chat/completions"
+      ],
+      "object": "model",
+      "owned_by": "freepi",
+      "pricing": {
+        "completion": "0.0000006",
+        "input_cache_read": "0.000000003",
+        "prompt": "0.00000015"
+      },
+      "reasoning": true,
+      "reasoning_levels": [
+        "low",
+        "high",
+        "max"
+      ],
+      "supported_parameters": [
+        "tools",
+        "tool_choice",
+        "reasoning"
+      ],
+      "supported_reasoning_levels": [
+        {
+          "effort": "low"
+        },
+        {
+          "effort": "high"
+        },
+        {
+          "effort": "max"
+        }
+      ],
+      "tool_call": true,
+      "type": "model"
+    },
+    {
+      "context_length": 128000,
+      "context_window": 128000,
+      "created": 0,
+      "created_at": "2025-01-01T00:00:00Z",
+      "display_name": "auto/coding:free",
+      "id": "freeai/auto/coding:free",
+      "magpie_label": "auto/coding:free \u00b7 freeai",
+      "max_input_tokens": 128000,
+      "native_endpoints": [
+        "/v1/chat/completions"
+      ],
+      "object": "model",
+      "owned_by": "freeai",
+      "reasoning": false,
+      "reasoning_levels": [],
+      "supported_parameters": [
+        "tools",
+        "tool_choice"
+      ],
+      "supported_reasoning_levels": [],
+      "tool_call": true,
+      "type": "model"
+    },
+    {
+      "context_length": 128000,
+      "context_window": 128000,
+      "created": 0,
+      "created_at": "2025-01-01T00:00:00Z",
+      "display_name": "auto/chat:free",
+      "id": "freeai/auto/chat:free",
+      "magpie_label": "auto/chat:free \u00b7 freeai",
+      "max_input_tokens": 128000,
+      "native_endpoints": [
+        "/v1/chat/completions"
+      ],
+      "object": "model",
+      "owned_by": "freeai",
+      "reasoning": false,
+      "reasoning_levels": [],
+      "supported_parameters": [
+        "tools",
+        "tool_choice"
+      ],
+      "supported_reasoning_levels": [],
+      "tool_call": true,
+      "type": "model"
+    },
+    {
+      "context_length": 128000,
+      "context_window": 128000,
+      "created": 0,
+      "created_at": "2025-01-01T00:00:00Z",
+      "display_name": "auto/reasoning:free",
+      "id": "freeai/auto/reasoning:free",
+      "magpie_label": "auto/reasoning:free \u00b7 freeai",
+      "max_input_tokens": 128000,
+      "native_endpoints": [
+        "/v1/chat/completions"
+      ],
+      "object": "model",
+      "owned_by": "freeai",
+      "reasoning": false,
+      "reasoning_levels": [],
+      "supported_parameters": [
+        "tools",
+        "tool_choice"
+      ],
+      "supported_reasoning_levels": [],
+      "tool_call": true,
+      "type": "model"
+    },
+    {
+      "context_length": 1000000,
+      "context_window": 1000000,
+      "created": 0,
+      "created_at": "2025-01-01T00:00:00Z",
+      "display_name": "nemotron-3.5-lightning-free",
+      "id": "freeai/cheaperinference/nemotron-3.5-lightning-free",
+      "magpie_label": "nemotron-3.5-lightning-free \u00b7 freeai",
+      "max_input_tokens": 1000000,
+      "max_output_tokens": 65000,
+      "modalities": {
+        "input": [
+          "text"
+        ]
+      },
+      "native_endpoints": [
+        "/v1/chat/completions"
+      ],
+      "object": "model",
+      "owned_by": "freeai",
+      "reasoning": true,
+      "reasoning_levels": [
+        "none",
+        "low",
+        "medium",
+        "high"
+      ],
+      "supported_parameters": [
+        "tools",
+        "tool_choice",
+        "reasoning"
+      ],
+      "supported_reasoning_levels": [
+        {
+          "effort": "none"
+        },
+        {
+          "effort": "low"
+        },
+        {
+          "effort": "medium"
+        },
+        {
+          "effort": "high"
+        }
+      ],
+      "tool_call": true,
+      "type": "model"
+    },
+    {
+      "context_length": 256000,
+      "context_window": 256000,
+      "created": 0,
+      "created_at": "2025-01-01T00:00:00Z",
+      "display_name": "glyph-cluster",
+      "id": "freeai/cheaperinference/glyph-cluster",
+      "magpie_label": "glyph-cluster \u00b7 freeai",
+      "max_input_tokens": 256000,
+      "max_output_tokens": 256000,
+      "modalities": {
+        "input": [
+          "text"
+        ]
+      },
+      "native_endpoints": [
+        "/v1/chat/completions"
+      ],
+      "object": "model",
+      "owned_by": "freeai",
+      "reasoning": true,
+      "reasoning_levels": [
+        "low",
+        "medium",
+        "high",
+        "xhigh"
+      ],
+      "supported_parameters": [
+        "tools",
+        "tool_choice",
+        "reasoning"
+      ],
+      "supported_reasoning_levels": [
+        {
+          "effort": "low"
+        },
+        {
+          "effort": "medium"
+        },
+        {
+          "effort": "high"
+        },
+        {
+          "effort": "xhigh"
+        }
+      ],
+      "tool_call": true,
+      "type": "model"
+    },
+    {
+      "context_length": 131072,
+      "context_window": 131072,
+      "created": 0,
+      "created_at": "2025-01-01T00:00:00Z",
+      "display_name": "arrow-2.5",
+      "id": "freeai/cheaperinference/arrow-2.5",
+      "magpie_label": "arrow-2.5 \u00b7 freeai",
+      "max_input_tokens": 131072,
+      "max_output_tokens": 65536,
+      "modalities": {
+        "input": [
+          "text",
+          "image"
+        ]
+      },
+      "native_endpoints": [
+        "/v1/chat/completions"
+      ],
+      "object": "model",
+      "owned_by": "freeai",
+      "reasoning": true,
+      "reasoning_levels": [
+        "low",
+        "medium",
+        "high",
+        "xhigh"
+      ],
+      "supported_parameters": [
+        "tools",
+        "tool_choice",
+        "reasoning"
+      ],
+      "supported_reasoning_levels": [
+        {
+          "effort": "low"
+        },
+        {
+          "effort": "medium"
+        },
+        {
+          "effort": "high"
+        },
+        {
+          "effort": "xhigh"
+        }
+      ],
+      "tool_call": true,
+      "type": "model"
+    },
+    {
+      "context_length": 1048576,
+      "context_window": 1048576,
+      "created": 0,
+      "created_at": "2025-01-01T00:00:00Z",
+      "display_name": "beam-contributor",
+      "id": "freeai/cheaperinference/beam-contributor",
+      "magpie_label": "beam-contributor \u00b7 freeai",
+      "max_input_tokens": 1048576,
+      "max_output_tokens": 131072,
+      "modalities": {
+        "input": [
+          "text"
+        ]
+      },
+      "native_endpoints": [
+        "/v1/chat/completions"
+      ],
+      "object": "model",
+      "owned_by": "freeai",
+      "reasoning": true,
+      "reasoning_levels": [
+        "low",
+        "medium",
+        "high",
+        "xhigh",
+        "max"
+      ],
+      "supported_parameters": [
+        "tools",
+        "tool_choice",
+        "reasoning"
+      ],
+      "supported_reasoning_levels": [
+        {
+          "effort": "low"
+        },
+        {
+          "effort": "medium"
+        },
+        {
+          "effort": "high"
+        },
+        {
+          "effort": "xhigh"
+        },
+        {
+          "effort": "max"
+        }
+      ],
+      "tool_call": true,
+      "type": "model"
+    },
+    {
+      "context_length": 4194304,
+      "context_window": 4194304,
+      "created": 0,
+      "created_at": "2025-01-01T00:00:00Z",
+      "display_name": "subq-savant-1.4",
+      "id": "freeai/cheaperinference/subq-savant-1.4",
+      "magpie_label": "subq-savant-1.4 \u00b7 freeai",
+      "max_input_tokens": 4194304,
+      "max_output_tokens": 4194304,
+      "modalities": {
+        "input": [
+          "text",
+          "image",
+          "pdf"
+        ]
+      },
+      "native_endpoints": [
+        "/v1/chat/completions"
+      ],
+      "object": "model",
+      "owned_by": "freeai",
+      "reasoning": true,
+      "reasoning_levels": [
+        "low",
+        "high",
+        "max"
+      ],
+      "supported_parameters": [
+        "tools",
+        "tool_choice",
+        "reasoning"
+      ],
+      "supported_reasoning_levels": [
+        {
+          "effort": "low"
+        },
+        {
+          "effort": "high"
+        },
+        {
+          "effort": "max"
+        }
+      ],
+      "tool_call": true,
+      "type": "model"
+    },
+    {
+      "context_length": 1000000,
+      "context_window": 1000000,
+      "created": 0,
+      "created_at": "2025-01-01T00:00:00Z",
+      "display_name": "toolcall",
+      "id": "freeai/cheaperinference/toolcall",
+      "magpie_label": "toolcall \u00b7 freeai",
+      "max_input_tokens": 1000000,
+      "max_output_tokens": 1000000,
+      "modalities": {
+        "input": [
+          "text"
+        ]
+      },
+      "native_endpoints": [
+        "/v1/chat/completions"
+      ],
+      "object": "model",
+      "owned_by": "freeai",
+      "reasoning": false,
+      "reasoning_levels": [],
+      "supported_parameters": [
+        "tools",
+        "tool_choice"
+      ],
+      "supported_reasoning_levels": [],
+      "tool_call": true,
+      "type": "model"
+    },
+    {
+      "context_length": 1000000,
+      "context_window": 1000000,
+      "created": 0,
+      "created_at": "2025-01-01T00:00:00Z",
+      "display_name": "Claude Sonnet 5.5",
+      "id": "commandcode-plan/claude-sonnet-5-5",
+      "magpie_label": "Claude Sonnet 5.5 \u00b7 Command Code Plan",
+      "max_input_tokens": 1000000,
+      "max_output_tokens": 128000,
+      "modalities": {
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "native_endpoints": [
+        "/v1/messages"
+      ],
+      "object": "model",
+      "owned_by": "commandcode-plan",
+      "pricing": {
+        "completion": "0.00001",
+        "input_cache_read": "0.0000001",
+        "input_cache_write": "0.0000025",
+        "prompt": "0.000002"
+      },
+      "reasoning": true,
+      "reasoning_levels": [
+        "low",
+        "medium",
+        "high",
+        "xhigh",
+        "max"
+      ],
+      "supported_parameters": [
+        "tools",
+        "tool_choice",
+        "reasoning"
+      ],
+      "supported_reasoning_levels": [
+        {
+          "effort": "low"
+        },
+        {
+          "effort": "medium"
+        },
+        {
+          "effort": "high"
+        },
+        {
+          "effort": "xhigh"
+        },
+        {
+          "effort": "max"
+        }
+      ],
+      "tool_call": true,
+      "type": "model"
+    },
+    {
+      "context_length": 1000000,
+      "context_window": 1000000,
+      "created": 0,
+      "created_at": "2025-01-01T00:00:00Z",
+      "display_name": "Claude Sonnet 5",
+      "id": "commandcode-plan/claude-sonnet-5",
+      "magpie_label": "Claude Sonnet 5 \u00b7 Command Code Plan",
+      "max_input_tokens": 1000000,
+      "max_output_tokens": 128000,
+      "modalities": {
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "native_endpoints": [
+        "/v1/messages"
+      ],
+      "object": "model",
+      "owned_by": "commandcode-plan",
+      "pricing": {
+        "completion": "0.00001",
+        "input_cache_read": "0.0000002",
+        "input_cache_write": "0.0000025",
+        "prompt": "0.000002"
+      },
+      "reasoning": true,
+      "reasoning_levels": [
+        "low",
+        "medium",
+        "high",
+        "xhigh",
+        "max"
+      ],
+      "supported_parameters": [
+        "tools",
+        "tool_choice",
+        "reasoning"
+      ],
+      "supported_reasoning_levels": [
+        {
+          "effort": "low"
+        },
+        {
+          "effort": "medium"
+        },
+        {
+          "effort": "high"
+        },
+        {
+          "effort": "xhigh"
+        },
+        {
+          "effort": "max"
+        }
+      ],
+      "tool_call": true,
+      "type": "model"
+    },
+    {
+      "context_length": 1000000,
+      "context_window": 1000000,
+      "created": 0,
+      "created_at": "2025-01-01T00:00:00Z",
+      "display_name": "Claude Sonnet 4.6",
+      "id": "commandcode-plan/claude-sonnet-4-6",
+      "magpie_label": "Claude Sonnet 4.6 \u00b7 Command Code Plan",
+      "max_input_tokens": 1000000,
+      "max_output_tokens": 128000,
+      "modalities": {
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "native_endpoints": [
+        "/v1/messages"
+      ],
+      "object": "model",
+      "owned_by": "commandcode-plan",
+      "pricing": {
+        "completion": "0.000015",
+        "input_cache_read": "0.0000003",
+        "input_cache_write": "0.00000375",
+        "prompt": "0.000003"
+      },
+      "reasoning": true,
+      "reasoning_levels": [
+        "low",
+        "medium",
+        "high",
+        "max"
+      ],
+      "supported_parameters": [
+        "tools",
+        "tool_choice",
+        "reasoning"
+      ],
+      "supported_reasoning_levels": [
+        {
+          "effort": "low"
+        },
+        {
+          "effort": "medium"
+        },
+        {
+          "effort": "high"
+        },
+        {
+          "effort": "max"
+        }
+      ],
+      "tool_call": true,
+      "type": "model"
+    },
+    {
+      "context_length": 1000000,
+      "context_window": 1000000,
+      "created": 0,
+      "created_at": "2025-01-01T00:00:00Z",
+      "display_name": "Claude Fable 5.2",
+      "id": "commandcode-plan/claude-fable-5-2",
+      "magpie_label": "Claude Fable 5.2 \u00b7 Command Code Plan",
+      "max_input_tokens": 1000000,
+      "max_output_tokens": 128000,
+      "modalities": {
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "native_endpoints": [
+        "/v1/messages"
+      ],
+      "object": "model",
+      "owned_by": "commandcode-plan",
+      "pricing": {
+        "completion": "0.00004",
+        "input_cache_read": "0.0000002",
+        "input_cache_write": "0.00001",
+        "prompt": "0.000008"
+      },
+      "reasoning": true,
+      "reasoning_levels": [
+        "low",
+        "medium",
+        "high",
+        "xhigh",
+        "max"
+      ],
+      "supported_parameters": [
+        "tools",
+        "tool_choice",
+        "reasoning"
+      ],
+      "supported_reasoning_levels": [
+        {
+          "effort": "low"
+        },
+        {
+          "effort": "medium"
+        },
+        {
+          "effort": "high"
+        },
+        {
+          "effort": "xhigh"
+        },
+        {
+          "effort": "max"
+        }
+      ],
+      "tool_call": true,
+      "type": "model"
+    },
+    {
+      "context_length": 1000000,
+      "context_window": 1000000,
+      "created": 0,
+      "created_at": "2025-01-01T00:00:00Z",
+      "display_name": "Claude Fable 5.1",
+      "id": "commandcode-plan/claude-fable-5-1",
+      "magpie_label": "Claude Fable 5.1 \u00b7 Command Code Plan",
+      "max_input_tokens": 1000000,
+      "max_output_tokens": 128000,
+      "modalities": {
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "native_endpoints": [
+        "/v1/messages"
+      ],
+      "object": "model",
+      "owned_by": "commandcode-plan",
+      "pricing": {
+        "completion": "0.00005",
+        "input_cache_read": "0.00000025",
+        "input_cache_write": "0.0000125",
+        "prompt": "0.00001"
+      },
+      "reasoning": true,
+      "reasoning_levels": [
+        "low",
+        "medium",
+        "high",
+        "xhigh",
+        "max"
+      ],
+      "supported_parameters": [
+        "tools",
+        "tool_choice",
+        "reasoning"
+      ],
+      "supported_reasoning_levels": [
+        {
+          "effort": "low"
+        },
+        {
+          "effort": "medium"
+        },
+        {
+          "effort": "high"
+        },
+        {
+          "effort": "xhigh"
+        },
+        {
+          "effort": "max"
+        }
+      ],
+      "tool_call": true,
+      "type": "model"
+    },
+    {
+      "context_length": 1000000,
+      "context_window": 1000000,
+      "created": 0,
+      "created_at": "2025-01-01T00:00:00Z",
+      "display_name": "Claude Fable 5",
+      "id": "commandcode-plan/claude-fable-5",
+      "magpie_label": "Claude Fable 5 \u00b7 Command Code Plan",
+      "max_input_tokens": 1000000,
+      "max_output_tokens": 128000,
+      "modalities": {
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "native_endpoints": [
+        "/v1/messages"
+      ],
+      "object": "model",
+      "owned_by": "commandcode-plan",
+      "pricing": {
+        "completion": "0.00005",
+        "input_cache_read": "0.000001",
+        "input_cache_write": "0.0000125",
+        "prompt": "0.00001"
+      },
+      "reasoning": true,
+      "reasoning_levels": [
+        "low",
+        "medium",
+        "high",
+        "xhigh",
+        "max"
+      ],
+      "supported_parameters": [
+        "tools",
+        "tool_choice",
+        "reasoning"
+      ],
+      "supported_reasoning_levels": [
+        {
+          "effort": "low"
+        },
+        {
+          "effort": "medium"
+        },
+        {
+          "effort": "high"
+        },
+        {
+          "effort": "xhigh"
+        },
+        {
+          "effort": "max"
+        }
+      ],
+      "tool_call": true,
+      "type": "model"
+    },
+    {
+      "context_length": 1000000,
+      "context_window": 1000000,
+      "created": 0,
+      "created_at": "2025-01-01T00:00:00Z",
+      "display_name": "Claude Opus 5.5",
+      "id": "commandcode-plan/claude-opus-5-5",
+      "magpie_label": "Claude Opus 5.5 \u00b7 Command Code Plan",
+      "max_input_tokens": 1000000,
+      "max_output_tokens": 128000,
+      "modalities": {
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "native_endpoints": [
+        "/v1/messages"
+      ],
+      "object": "model",
+      "owned_by": "commandcode-plan",
+      "pricing": {
+        "completion": "0.00002",
+        "input_cache_read": "0.0000002",
+        "input_cache_write": "0.000005",
+        "prompt": "0.000004"
+      },
+      "reasoning": true,
+      "reasoning_levels": [
+        "low",
+        "medium",
+        "high",
+        "xhigh",
+        "max"
+      ],
+      "supported_parameters": [
+        "tools",
+        "tool_choice",
+        "reasoning"
+      ],
+      "supported_reasoning_levels": [
+        {
+          "effort": "low"
+        },
+        {
+          "effort": "medium"
+        },
+        {
+          "effort": "high"
+        },
+        {
+          "effort": "xhigh"
+        },
+        {
+          "effort": "max"
+        }
+      ],
+      "tool_call": true,
+      "type": "model"
+    },
+    {
+      "context_length": 1000000,
+      "context_window": 1000000,
+      "created": 0,
+      "created_at": "2025-01-01T00:00:00Z",
+      "display_name": "Claude Opus 5",
+      "id": "commandcode-plan/claude-opus-5",
+      "magpie_label": "Claude Opus 5 \u00b7 Command Code Plan",
+      "max_input_tokens": 1000000,
+      "max_output_tokens": 128000,
+      "modalities": {
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "native_endpoints": [
+        "/v1/messages"
+      ],
+      "object": "model",
+      "owned_by": "commandcode-plan",
+      "pricing": {
+        "completion": "0.000025",
+        "input_cache_read": "0.0000005",
+        "input_cache_write": "0.00000625",
+        "prompt": "0.000005"
+      },
+      "reasoning": true,
+      "reasoning_levels": [
+        "low",
+        "medium",
+        "high",
+        "xhigh",
+        "max"
+      ],
+      "supported_parameters": [
+        "tools",
+        "tool_choice",
+        "reasoning"
+      ],
+      "supported_reasoning_levels": [
+        {
+          "effort": "low"
+        },
+        {
+          "effort": "medium"
+        },
+        {
+          "effort": "high"
+        },
+        {
+          "effort": "xhigh"
+        },
+        {
+          "effort": "max"
+        }
+      ],
+      "tool_call": true,
+      "type": "model"
+    },
+    {
+      "context_length": 1000000,
+      "context_window": 1000000,
+      "created": 0,
+      "created_at": "2025-01-01T00:00:00Z",
+      "display_name": "Claude Opus 4.8",
+      "id": "commandcode-plan/claude-opus-4-8",
+      "magpie_label": "Claude Opus 4.8 \u00b7 Command Code Plan",
+      "max_input_tokens": 1000000,
+      "max_output_tokens": 128000,
+      "modalities": {
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "native_endpoints": [
+        "/v1/messages"
+      ],
+      "object": "model",
+      "owned_by": "commandcode-plan",
+      "pricing": {
+        "completion": "0.000025",
+        "input_cache_read": "0.0000005",
+        "input_cache_write": "0.00000625",
+        "prompt": "0.000005"
+      },
+      "reasoning": true,
+      "reasoning_levels": [
+        "low",
+        "medium",
+        "high",
+        "xhigh",
+        "max"
+      ],
+      "supported_parameters": [
+        "tools",
+        "tool_choice",
+        "reasoning"
+      ],
+      "supported_reasoning_levels": [
+        {
+          "effort": "low"
+        },
+        {
+          "effort": "medium"
+        },
+        {
+          "effort": "high"
+        },
+        {
+          "effort": "xhigh"
+        },
+        {
+          "effort": "max"
+        }
+      ],
+      "tool_call": true,
+      "type": "model"
+    },
+    {
+      "context_length": 1000000,
+      "context_window": 1000000,
+      "created": 0,
+      "created_at": "2025-01-01T00:00:00Z",
+      "display_name": "Claude Opus 4.7",
+      "id": "commandcode-plan/claude-opus-4-7",
+      "magpie_label": "Claude Opus 4.7 \u00b7 Command Code Plan",
+      "max_input_tokens": 1000000,
+      "max_output_tokens": 128000,
+      "modalities": {
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "native_endpoints": [
+        "/v1/messages"
+      ],
+      "object": "model",
+      "owned_by": "commandcode-plan",
+      "pricing": {
+        "completion": "0.000025",
+        "input_cache_read": "0.0000005",
+        "input_cache_write": "0.00000625",
+        "prompt": "0.000005"
+      },
+      "reasoning": true,
+      "reasoning_levels": [
+        "low",
+        "medium",
+        "high",
+        "xhigh",
+        "max"
+      ],
+      "supported_parameters": [
+        "tools",
+        "tool_choice",
+        "reasoning"
+      ],
+      "supported_reasoning_levels": [
+        {
+          "effort": "low"
+        },
+        {
+          "effort": "medium"
+        },
+        {
+          "effort": "high"
+        },
+        {
+          "effort": "xhigh"
+        },
+        {
+          "effort": "max"
+        }
+      ],
+      "tool_call": true,
+      "type": "model"
+    },
+    {
+      "context_length": 1000000,
+      "context_window": 1000000,
+      "created": 0,
+      "created_at": "2025-01-01T00:00:00Z",
+      "display_name": "Claude Haiku 5.5",
+      "id": "commandcode-plan/claude-haiku-5-5",
+      "magpie_label": "Claude Haiku 5.5 \u00b7 Command Code Plan",
+      "max_input_tokens": 1000000,
+      "max_output_tokens": 128000,
+      "modalities": {
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "native_endpoints": [
+        "/v1/messages"
+      ],
+      "object": "model",
+      "owned_by": "commandcode-plan",
+      "pricing": {
+        "completion": "0.0000005",
+        "input_cache_read": "0.00000001",
+        "input_cache_write": "0.000000125",
+        "prompt": "0.0000001"
+      },
+      "reasoning": true,
+      "reasoning_levels": [
+        "low",
+        "medium",
+        "high",
+        "xhigh",
+        "max"
+      ],
+      "supported_parameters": [
+        "tools",
+        "tool_choice",
+        "reasoning"
+      ],
+      "supported_reasoning_levels": [
+        {
+          "effort": "low"
+        },
+        {
+          "effort": "medium"
+        },
+        {
+          "effort": "high"
+        },
+        {
+          "effort": "xhigh"
+        },
+        {
+          "effort": "max"
+        }
+      ],
+      "tool_call": true,
+      "type": "model"
+    },
+    {
+      "context_length": 200000,
+      "context_window": 200000,
+      "created": 0,
+      "created_at": "2025-01-01T00:00:00Z",
+      "display_name": "Claude Haiku 4.5",
+      "id": "commandcode-plan/claude-haiku-4-5-20251001",
+      "magpie_label": "Claude Haiku 4.5 \u00b7 Command Code Plan",
+      "max_input_tokens": 200000,
+      "max_output_tokens": 64000,
+      "modalities": {
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "native_endpoints": [
+        "/v1/messages"
+      ],
+      "object": "model",
+      "owned_by": "commandcode-plan",
+      "pricing": {
+        "completion": "0.000005",
+        "input_cache_read": "0.0000001",
+        "input_cache_write": "0.00000125",
+        "prompt": "0.000001"
+      },
+      "reasoning": true,
+      "reasoning_levels": [
+        "low",
+        "medium",
+        "high",
+        "xhigh",
+        "max"
+      ],
+      "supported_parameters": [
+        "tools",
+        "tool_choice",
+        "reasoning"
+      ],
+      "supported_reasoning_levels": [
+        {
+          "effort": "low"
+        },
+        {
+          "effort": "medium"
+        },
+        {
+          "effort": "high"
+        },
+        {
+          "effort": "xhigh"
+        },
+        {
+          "effort": "max"
+        }
+      ],
+      "tool_call": true,
+      "type": "model"
+    },
+    {
+      "context_length": 1050000,
+      "context_window": 1050000,
+      "created": 0,
+      "created_at": "2025-01-01T00:00:00Z",
+      "display_name": "GPT-6 Astra",
+      "id": "commandcode-plan/gpt-6-astra",
+      "magpie_label": "GPT-6 Astra \u00b7 Command Code Plan",
+      "max_input_tokens": 1050000,
+      "max_output_tokens": 128000,
+      "modalities": {
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "native_endpoints": [
+        "/v1/chat/completions",
+        "/v1/responses"
+      ],
+      "object": "model",
+      "owned_by": "commandcode-plan",
+      "pricing": {
+        "completion": "0.00005",
+        "input_cache_read": "0.000001",
+        "input_cache_write": "0.0000125",
+        "prompt": "0.00001"
+      },
+      "reasoning": true,
+      "reasoning_levels": [
+        "low",
+        "medium",
+        "high",
+        "xhigh",
+        "max",
+        "ultra"
+      ],
+      "supported_parameters": [
+        "tools",
+        "tool_choice",
+        "reasoning"
+      ],
+      "supported_reasoning_levels": [
+        {
+          "effort": "low"
+        },
+        {
+          "effort": "medium"
+        },
+        {
+          "effort": "high"
+        },
+        {
+          "effort": "xhigh"
+        },
+        {
+          "effort": "max"
+        },
+        {
+          "effort": "ultra"
+        }
+      ],
+      "tool_call": true,
+      "type": "model"
+    },
+    {
+      "context_length": 1050000,
+      "context_window": 1050000,
+      "created": 0,
+      "created_at": "2025-01-01T00:00:00Z",
+      "display_name": "GPT-6.3 Astra",
+      "id": "commandcode-plan/gpt-6.3-astra",
+      "magpie_label": "GPT-6.3 Astra \u00b7 Command Code Plan",
+      "max_input_tokens": 1050000,
+      "max_output_tokens": 128000,
+      "modalities": {
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "native_endpoints": [
+        "/v1/chat/completions",
+        "/v1/responses"
+      ],
+      "object": "model",
+      "owned_by": "commandcode-plan",
+      "pricing": {
+        "completion": "0.00004",
+        "input_cache_read": "0.0000004",
+        "input_cache_write": "0.00001",
+        "prompt": "0.000008"
+      },
+      "reasoning": true,
+      "reasoning_levels": [
+        "low",
+        "medium",
+        "high",
+        "xhigh",
+        "max",
+        "ultra"
+      ],
+      "supported_parameters": [
+        "tools",
+        "tool_choice",
+        "reasoning"
+      ],
+      "supported_reasoning_levels": [
+        {
+          "effort": "low"
+        },
+        {
+          "effort": "medium"
+        },
+        {
+          "effort": "high"
+        },
+        {
+          "effort": "xhigh"
+        },
+        {
+          "effort": "max"
+        },
+        {
+          "effort": "ultra"
+        }
+      ],
+      "tool_call": true,
+      "type": "model"
+    },
+    {
+      "context_length": 1050000,
+      "context_window": 1050000,
+      "created": 0,
+      "created_at": "2025-01-01T00:00:00Z",
+      "display_name": "GPT-6.2 Astra",
+      "id": "commandcode-plan/gpt-6.2-astra",
+      "magpie_label": "GPT-6.2 Astra \u00b7 Command Code Plan",
+      "max_input_tokens": 1050000,
+      "max_output_tokens": 128000,
+      "modalities": {
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "native_endpoints": [
+        "/v1/chat/completions",
+        "/v1/responses"
+      ],
+      "object": "model",
+      "owned_by": "commandcode-plan",
+      "pricing": {
+        "completion": "0.00004",
+        "input_cache_read": "0.0000004",
+        "input_cache_write": "0.00001",
+        "prompt": "0.000008"
+      },
+      "reasoning": true,
+      "reasoning_levels": [
+        "low",
+        "medium",
+        "high",
+        "xhigh",
+        "max",
+        "ultra"
+      ],
+      "supported_parameters": [
+        "tools",
+        "tool_choice",
+        "reasoning"
+      ],
+      "supported_reasoning_levels": [
+        {
+          "effort": "low"
+        },
+        {
+          "effort": "medium"
+        },
+        {
+          "effort": "high"
+        },
+        {
+          "effort": "xhigh"
+        },
+        {
+          "effort": "max"
+        },
+        {
+          "effort": "ultra"
+        }
+      ],
+      "tool_call": true,
+      "type": "model"
+    },
+    {
+      "context_length": 1050000,
+      "context_window": 1050000,
+      "created": 0,
+      "created_at": "2025-01-01T00:00:00Z",
+      "display_name": "GPT-6.2 Sol",
+      "id": "commandcode-plan/gpt-6.2-sol",
+      "magpie_label": "GPT-6.2 Sol \u00b7 Command Code Plan",
+      "max_input_tokens": 1050000,
+      "max_output_tokens": 128000,
+      "modalities": {
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "native_endpoints": [
+        "/v1/chat/completions",
+        "/v1/responses"
+      ],
+      "object": "model",
+      "owned_by": "commandcode-plan",
+      "pricing": {
+        "completion": "0.00001",
+        "input_cache_read": "0.0000001",
+        "input_cache_write": "0.0000025",
+        "prompt": "0.000002"
+      },
+      "reasoning": true,
+      "reasoning_levels": [
+        "low",
+        "medium",
+        "high",
+        "xhigh",
+        "max",
+        "ultra"
+      ],
+      "supported_parameters": [
+        "tools",
+        "tool_choice",
+        "reasoning"
+      ],
+      "supported_reasoning_levels": [
+        {
+          "effort": "low"
+        },
+        {
+          "effort": "medium"
+        },
+        {
+          "effort": "high"
+        },
+        {
+          "effort": "xhigh"
+        },
+        {
+          "effort": "max"
+        },
+        {
+          "effort": "ultra"
+        }
+      ],
+      "tool_call": true,
+      "type": "model"
+    },
+    {
+      "context_length": 1050000,
+      "context_window": 1050000,
+      "created": 0,
+      "created_at": "2025-01-01T00:00:00Z",
+      "display_name": "GPT-6.1 Sol",
+      "id": "commandcode-plan/gpt-6.1-sol",
+      "magpie_label": "GPT-6.1 Sol \u00b7 Command Code Plan",
+      "max_input_tokens": 1050000,
+      "max_output_tokens": 128000,
+      "modalities": {
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "native_endpoints": [
+        "/v1/chat/completions",
+        "/v1/responses"
+      ],
+      "object": "model",
+      "owned_by": "commandcode-plan",
+      "pricing": {
+        "completion": "0.00001",
+        "input_cache_read": "0.0000001",
+        "input_cache_write": "0.0000025",
+        "prompt": "0.000002"
+      },
+      "reasoning": true,
+      "reasoning_levels": [
+        "low",
+        "medium",
+        "high",
+        "xhigh",
+        "max",
+        "ultra"
+      ],
+      "supported_parameters": [
+        "tools",
+        "tool_choice",
+        "reasoning"
+      ],
+      "supported_reasoning_levels": [
+        {
+          "effort": "low"
+        },
+        {
+          "effort": "medium"
+        },
+        {
+          "effort": "high"
+        },
+        {
+          "effort": "xhigh"
+        },
+        {
+          "effort": "max"
+        },
+        {
+          "effort": "ultra"
+        }
+      ],
+      "tool_call": true,
+      "type": "model"
+    },
+    {
+      "context_length": 1050000,
+      "context_window": 1050000,
+      "created": 0,
+      "created_at": "2025-01-01T00:00:00Z",
+      "display_name": "GPT-6.1 Terra",
+      "id": "commandcode-plan/gpt-6.1-terra",
+      "magpie_label": "GPT-6.1 Terra \u00b7 Command Code Plan",
+      "max_input_tokens": 1050000,
+      "max_output_tokens": 128000,
+      "modalities": {
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "native_endpoints": [
+        "/v1/chat/completions",
+        "/v1/responses"
+      ],
+      "object": "model",
+      "owned_by": "commandcode-plan",
+      "pricing": {
+        "completion": "0.000005",
+        "input_cache_read": "0.00000005",
+        "input_cache_write": "0.00000125",
+        "prompt": "0.000001"
+      },
+      "reasoning": true,
+      "reasoning_levels": [
+        "none",
+        "low",
+        "medium",
+        "high",
+        "xhigh",
+        "max",
+        "ultra"
+      ],
+      "supported_parameters": [
+        "tools",
+        "tool_choice",
+        "reasoning"
+      ],
+      "supported_reasoning_levels": [
+        {
+          "effort": "none"
+        },
+        {
+          "effort": "low"
+        },
+        {
+          "effort": "medium"
+        },
+        {
+          "effort": "high"
+        },
+        {
+          "effort": "xhigh"
+        },
+        {
+          "effort": "max"
+        },
+        {
+          "effort": "ultra"
+        }
+      ],
+      "tool_call": true,
+      "type": "model"
+    },
+    {
+      "context_length": 1050000,
+      "context_window": 1050000,
+      "created": 0,
+      "created_at": "2025-01-01T00:00:00Z",
+      "display_name": "GPT-6 Sol",
+      "id": "commandcode-plan/gpt-6-sol",
+      "magpie_label": "GPT-6 Sol \u00b7 Command Code Plan",
+      "max_input_tokens": 1050000,
+      "max_output_tokens": 128000,
+      "modalities": {
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "native_endpoints": [
+        "/v1/chat/completions",
+        "/v1/responses"
+      ],
+      "object": "model",
+      "owned_by": "commandcode-plan",
+      "pricing": {
+        "completion": "0.00001",
+        "input_cache_read": "0.0000002",
+        "input_cache_write": "0.0000025",
+        "prompt": "0.000002"
+      },
+      "reasoning": true,
+      "reasoning_levels": [
+        "none",
+        "low",
+        "medium",
+        "high",
+        "xhigh",
+        "max",
+        "ultra"
+      ],
+      "supported_parameters": [
+        "tools",
+        "tool_choice",
+        "reasoning"
+      ],
+      "supported_reasoning_levels": [
+        {
+          "effort": "none"
+        },
+        {
+          "effort": "low"
+        },
+        {
+          "effort": "medium"
+        },
+        {
+          "effort": "high"
+        },
+        {
+          "effort": "xhigh"
+        },
+        {
+          "effort": "max"
+        },
+        {
+          "effort": "ultra"
+        }
+      ],
+      "tool_call": true,
+      "type": "model"
+    },
+    {
+      "context_length": 1050000,
+      "context_window": 1050000,
+      "created": 0,
+      "created_at": "2025-01-01T00:00:00Z",
+      "display_name": "GPT-6 Luna",
+      "id": "commandcode-plan/gpt-6-luna",
+      "magpie_label": "GPT-6 Luna \u00b7 Command Code Plan",
+      "max_input_tokens": 1050000,
+      "max_output_tokens": 128000,
+      "modalities": {
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "native_endpoints": [
+        "/v1/chat/completions",
+        "/v1/responses"
+      ],
+      "object": "model",
+      "owned_by": "commandcode-plan",
+      "pricing": {
+        "completion": "0.0000005",
+        "input_cache_read": "0.00000001",
+        "input_cache_write": "0.000000125",
+        "prompt": "0.0000001"
+      },
+      "reasoning": true,
+      "reasoning_levels": [
+        "none",
+        "low",
+        "medium",
+        "high",
+        "xhigh",
+        "max"
+      ],
+      "supported_parameters": [
+        "tools",
+        "tool_choice",
+        "reasoning"
+      ],
+      "supported_reasoning_levels": [
+        {
+          "effort": "none"
+        },
+        {
+          "effort": "low"
+        },
+        {
+          "effort": "medium"
+        },
+        {
+          "effort": "high"
+        },
+        {
+          "effort": "xhigh"
+        },
+        {
+          "effort": "max"
+        }
+      ],
+      "tool_call": true,
+      "type": "model"
+    },
+    {
+      "context_length": 1050000,
+      "context_window": 1050000,
+      "created": 0,
+      "created_at": "2025-01-01T00:00:00Z",
+      "display_name": "GPT-5.6 Sol",
+      "id": "commandcode-plan/gpt-5.6-sol",
+      "magpie_label": "GPT-5.6 Sol \u00b7 Command Code Plan",
+      "max_input_tokens": 1050000,
+      "max_output_tokens": 128000,
+      "modalities": {
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "native_endpoints": [
+        "/v1/chat/completions",
+        "/v1/responses"
+      ],
+      "object": "model",
+      "owned_by": "commandcode-plan",
+      "pricing": {
+        "completion": "0.00003",
+        "input_cache_read": "0.0000005",
+        "input_cache_write": "0.00000625",
+        "prompt": "0.000005"
+      },
+      "reasoning": true,
+      "reasoning_levels": [
+        "none",
+        "low",
+        "medium",
+        "high",
+        "xhigh",
+        "max",
+        "ultra"
+      ],
+      "supported_parameters": [
+        "tools",
+        "tool_choice",
+        "reasoning"
+      ],
+      "supported_reasoning_levels": [
+        {
+          "effort": "none"
+        },
+        {
+          "effort": "low"
+        },
+        {
+          "effort": "medium"
+        },
+        {
+          "effort": "high"
+        },
+        {
+          "effort": "xhigh"
+        },
+        {
+          "effort": "max"
+        },
+        {
+          "effort": "ultra"
+        }
+      ],
+      "tool_call": true,
+      "type": "model"
+    },
+    {
+      "context_length": 1050000,
+      "context_window": 1050000,
+      "created": 0,
+      "created_at": "2025-01-01T00:00:00Z",
+      "display_name": "GPT-5.6 Terra",
+      "id": "commandcode-plan/gpt-5.6-terra",
+      "magpie_label": "GPT-5.6 Terra \u00b7 Command Code Plan",
+      "max_input_tokens": 1050000,
+      "max_output_tokens": 128000,
+      "modalities": {
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "native_endpoints": [
+        "/v1/chat/completions",
+        "/v1/responses"
+      ],
+      "object": "model",
+      "owned_by": "commandcode-plan",
+      "pricing": {
+        "completion": "0.000012",
+        "input_cache_read": "0.0000002",
+        "input_cache_write": "0.0000025",
+        "prompt": "0.000002"
+      },
+      "reasoning": true,
+      "reasoning_levels": [
+        "none",
+        "low",
+        "medium",
+        "high",
+        "xhigh",
+        "max",
+        "ultra"
+      ],
+      "supported_parameters": [
+        "tools",
+        "tool_choice",
+        "reasoning"
+      ],
+      "supported_reasoning_levels": [
+        {
+          "effort": "none"
+        },
+        {
+          "effort": "low"
+        },
+        {
+          "effort": "medium"
+        },
+        {
+          "effort": "high"
+        },
+        {
+          "effort": "xhigh"
+        },
+        {
+          "effort": "max"
+        },
+        {
+          "effort": "ultra"
+        }
+      ],
+      "tool_call": true,
+      "type": "model"
+    },
+    {
+      "context_length": 1050000,
+      "context_window": 1050000,
+      "created": 0,
+      "created_at": "2025-01-01T00:00:00Z",
+      "display_name": "GPT-5.6 Luna",
+      "id": "commandcode-plan/gpt-5.6-luna",
+      "magpie_label": "GPT-5.6 Luna \u00b7 Command Code Plan",
+      "max_input_tokens": 1050000,
+      "max_output_tokens": 128000,
+      "modalities": {
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "native_endpoints": [
+        "/v1/chat/completions",
+        "/v1/responses"
+      ],
+      "object": "model",
+      "owned_by": "commandcode-plan",
+      "pricing": {
+        "completion": "0.0000012",
+        "input_cache_read": "0.00000002",
+        "input_cache_write": "0.00000025",
+        "prompt": "0.0000002"
+      },
+      "reasoning": true,
+      "reasoning_levels": [
+        "none",
+        "low",
+        "medium",
+        "high",
+        "xhigh",
+        "max"
+      ],
+      "supported_parameters": [
+        "tools",
+        "tool_choice",
+        "reasoning"
+      ],
+      "supported_reasoning_levels": [
+        {
+          "effort": "none"
+        },
+        {
+          "effort": "low"
+        },
+        {
+          "effort": "medium"
+        },
+        {
+          "effort": "high"
+        },
+        {
+          "effort": "xhigh"
+        },
+        {
+          "effort": "max"
+        }
+      ],
+      "tool_call": true,
+      "type": "model"
+    },
+    {
+      "context_length": 400000,
+      "context_window": 400000,
+      "created": 0,
+      "created_at": "2025-01-01T00:00:00Z",
+      "display_name": "GPT-5.5",
+      "id": "commandcode-plan/gpt-5.5",
+      "magpie_label": "GPT-5.5 \u00b7 Command Code Plan",
+      "max_input_tokens": 400000,
+      "max_output_tokens": 128000,
+      "modalities": {
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "native_endpoints": [
+        "/v1/chat/completions",
+        "/v1/responses"
+      ],
+      "object": "model",
+      "owned_by": "commandcode-plan",
+      "pricing": {
+        "completion": "0.00003",
+        "input_cache_read": "0.0000005",
+        "prompt": "0.000005"
+      },
+      "reasoning": true,
+      "reasoning_levels": [
+        "none",
+        "low",
+        "medium",
+        "high",
+        "xhigh"
+      ],
+      "supported_parameters": [
+        "tools",
+        "tool_choice",
+        "reasoning"
+      ],
+      "supported_reasoning_levels": [
+        {
+          "effort": "none"
+        },
+        {
+          "effort": "low"
+        },
+        {
+          "effort": "medium"
+        },
+        {
+          "effort": "high"
+        },
+        {
+          "effort": "xhigh"
+        }
+      ],
+      "tool_call": true,
+      "type": "model"
+    },
+    {
+      "context_length": 1048576,
+      "context_window": 1048576,
+      "created": 0,
+      "created_at": "2025-01-01T00:00:00Z",
+      "display_name": "Gemini 3.1 Pro Preview",
+      "id": "gemini/gemini-3.1-pro-preview",
+      "magpie_label": "Gemini 3.1 Pro Preview \u00b7 Gemini CLI",
+      "max_input_tokens": 1048576,
+      "max_output_tokens": 65536,
+      "modalities": {
+        "input": [
+          "text",
+          "image",
+          "audio",
+          "video",
+          "pdf"
+        ]
+      },
+      "object": "model",
+      "owned_by": "gemini",
+      "pricing": {
+        "completion": "0.000012",
+        "input_cache_read": "0.0000002",
+        "prompt": "0.000002"
+      },
+      "reasoning": true,
+      "reasoning_levels": [
+        "low",
+        "medium",
+        "high"
+      ],
+      "supported_parameters": [
+        "tools",
+        "tool_choice",
+        "reasoning"
+      ],
+      "supported_reasoning_levels": [
+        {
+          "effort": "low"
+        },
+        {
+          "effort": "medium"
+        },
+        {
+          "effort": "high"
+        }
+      ],
+      "tool_call": true,
+      "type": "model"
+    },
+    {
+      "context_length": 1000000,
+      "context_window": 1000000,
+      "created": 0,
+      "created_at": "2025-01-01T00:00:00Z",
+      "display_name": "Gemini 3 Pro Preview",
+      "id": "gemini/gemini-3-pro-preview",
+      "magpie_label": "Gemini 3 Pro Preview \u00b7 Gemini CLI",
+      "max_input_tokens": 1000000,
+      "max_output_tokens": 65536,
+      "modalities": {
+        "input": [
+          "text",
+          "image",
+          "audio",
+          "video"
+        ]
+      },
+      "object": "model",
+      "owned_by": "gemini",
+      "reasoning": true,
+      "reasoning_levels": [
+        "low",
+        "high"
+      ],
+      "supported_parameters": [
+        "tools",
+        "tool_choice",
+        "reasoning"
+      ],
+      "supported_reasoning_levels": [
+        {
+          "effort": "low"
+        },
+        {
+          "effort": "high"
+        }
+      ],
+      "tool_call": true,
+      "type": "model"
+    },
+    {
+      "context_length": 1048576,
+      "context_window": 1048576,
+      "created": 0,
+      "created_at": "2025-01-01T00:00:00Z",
+      "display_name": "Gemini 3 Flash Preview",
+      "id": "gemini/gemini-3-flash-preview",
+      "magpie_label": "Gemini 3 Flash Preview \u00b7 Gemini CLI",
+      "max_input_tokens": 1048576,
+      "max_output_tokens": 65536,
+      "modalities": {
+        "input": [
+          "text",
+          "image",
+          "audio",
+          "video",
+          "pdf"
+        ]
+      },
+      "object": "model",
+      "owned_by": "gemini",
+      "pricing": {
+        "completion": "0.000003",
+        "input_cache_read": "0.00000005",
+        "prompt": "0.0000005"
+      },
+      "reasoning": true,
+      "reasoning_levels": [
+        "minimal",
+        "low",
+        "medium",
+        "high"
+      ],
+      "supported_parameters": [
+        "tools",
+        "tool_choice",
+        "reasoning"
+      ],
+      "supported_reasoning_levels": [
+        {
+          "effort": "minimal"
+        },
+        {
+          "effort": "low"
+        },
+        {
+          "effort": "medium"
+        },
+        {
+          "effort": "high"
+        }
+      ],
+      "tool_call": true,
+      "type": "model"
+    },
+    {
+      "context_length": 1048576,
+      "context_window": 1048576,
+      "created": 0,
+      "created_at": "2025-01-01T00:00:00Z",
+      "display_name": "Gemini 3.8 Flash",
+      "id": "gemini/gemini-3.8-flash",
+      "magpie_label": "Gemini 3.8 Flash \u00b7 Gemini CLI",
+      "max_input_tokens": 1048576,
+      "max_output_tokens": 65536,
+      "modalities": {
+        "input": [
+          "text",
+          "image",
+          "audio",
+          "video",
+          "pdf"
+        ]
+      },
+      "object": "model",
+      "owned_by": "gemini",
+      "pricing": {
+        "completion": "0.0000075",
+        "input_cache_read": "0.00000015",
+        "prompt": "0.0000015"
+      },
+      "reasoning": true,
+      "reasoning_levels": [
+        "low",
+        "medium",
+        "high"
+      ],
+      "supported_parameters": [
+        "tools",
+        "tool_choice",
+        "reasoning"
+      ],
+      "supported_reasoning_levels": [
+        {
+          "effort": "low"
+        },
+        {
+          "effort": "medium"
+        },
+        {
+          "effort": "high"
+        }
+      ],
+      "tool_call": true,
+      "type": "model"
+    },
+    {
+      "context_length": 1048576,
+      "context_window": 1048576,
+      "created": 0,
+      "created_at": "2025-01-01T00:00:00Z",
+      "display_name": "Gemini 3.5 Flash",
+      "id": "gemini/gemini-3.5-flash",
+      "magpie_label": "Gemini 3.5 Flash \u00b7 Gemini CLI",
+      "max_input_tokens": 1048576,
+      "max_output_tokens": 65536,
+      "modalities": {
+        "input": [
+          "text",
+          "image",
+          "audio",
+          "video",
+          "pdf"
+        ]
+      },
+      "object": "model",
+      "owned_by": "gemini",
+      "pricing": {
+        "completion": "0.000009",
+        "input_cache_read": "0.00000015",
+        "prompt": "0.0000015"
+      },
+      "reasoning": true,
+      "reasoning_levels": [
+        "minimal",
+        "low",
+        "medium",
+        "high"
+      ],
+      "supported_parameters": [
+        "tools",
+        "tool_choice",
+        "reasoning"
+      ],
+      "supported_reasoning_levels": [
+        {
+          "effort": "minimal"
+        },
+        {
+          "effort": "low"
+        },
+        {
+          "effort": "medium"
+        },
+        {
+          "effort": "high"
+        }
+      ],
+      "tool_call": true,
+      "type": "model"
+    },
+    {
+      "context_length": 1048576,
+      "context_window": 1048576,
+      "created": 0,
+      "created_at": "2025-01-01T00:00:00Z",
+      "display_name": "Gemini 3.5 Flash Lite",
+      "id": "gemini/gemini-3.5-flash-lite",
+      "magpie_label": "Gemini 3.5 Flash Lite \u00b7 Gemini CLI",
+      "max_input_tokens": 1048576,
+      "max_output_tokens": 65536,
+      "modalities": {
+        "input": [
+          "text",
+          "image",
+          "audio",
+          "video",
+          "pdf"
+        ]
+      },
+      "object": "model",
+      "owned_by": "gemini",
+      "pricing": {
+        "completion": "0.0000025",
+        "input_cache_read": "0.00000003",
+        "prompt": "0.0000003"
+      },
+      "reasoning": true,
+      "reasoning_levels": [
+        "minimal",
+        "low",
+        "medium",
+        "high"
+      ],
+      "supported_parameters": [
+        "tools",
+        "tool_choice",
+        "reasoning"
+      ],
+      "supported_reasoning_levels": [
+        {
+          "effort": "minimal"
+        },
+        {
+          "effort": "low"
+        },
+        {
+          "effort": "medium"
+        },
+        {
+          "effort": "high"
+        }
+      ],
+      "tool_call": true,
+      "type": "model"
+    },
+    {
+      "context_length": 1048576,
+      "context_window": 1048576,
+      "created": 0,
+      "created_at": "2025-01-01T00:00:00Z",
+      "display_name": "Gemini 3.1 Flash Lite",
+      "id": "gemini/gemini-3.1-flash-lite",
+      "magpie_label": "Gemini 3.1 Flash Lite \u00b7 Gemini CLI",
+      "max_input_tokens": 1048576,
+      "max_output_tokens": 65536,
+      "modalities": {
+        "input": [
+          "text",
+          "image",
+          "audio",
+          "video",
+          "pdf"
+        ]
+      },
+      "object": "model",
+      "owned_by": "gemini",
+      "pricing": {
+        "completion": "0.0000015",
+        "input_cache_read": "0.000000025",
+        "prompt": "0.00000025"
+      },
+      "reasoning": true,
+      "reasoning_levels": [
+        "minimal",
+        "low",
+        "medium",
+        "high"
+      ],
+      "supported_parameters": [
+        "tools",
+        "tool_choice",
+        "reasoning"
+      ],
+      "supported_reasoning_levels": [
+        {
+          "effort": "minimal"
+        },
+        {
+          "effort": "low"
+        },
+        {
+          "effort": "medium"
+        },
+        {
+          "effort": "high"
+        }
+      ],
+      "tool_call": true,
+      "type": "model"
+    },
+    {
+      "context_length": 1048576,
+      "context_window": 1048576,
+      "created": 0,
+      "created_at": "2025-01-01T00:00:00Z",
+      "display_name": "Gemini 2.5 Pro",
+      "id": "gemini/gemini-2.5-pro",
+      "magpie_label": "Gemini 2.5 Pro \u00b7 Gemini CLI",
+      "max_input_tokens": 1048576,
+      "max_output_tokens": 65536,
+      "modalities": {
+        "input": [
+          "text",
+          "image",
+          "audio",
+          "video",
+          "pdf"
+        ]
+      },
+      "object": "model",
+      "owned_by": "gemini",
+      "pricing": {
+        "completion": "0.0000075",
+        "input_cache_read": "0.00000015",
+        "prompt": "0.0000015"
+      },
+      "reasoning": true,
+      "reasoning_levels": [
+        "low",
+        "medium",
+        "high"
+      ],
+      "supported_parameters": [
+        "tools",
+        "tool_choice",
+        "reasoning"
+      ],
+      "supported_reasoning_levels": [
+        {
+          "effort": "low"
+        },
+        {
+          "effort": "medium"
+        },
+        {
+          "effort": "high"
+        }
+      ],
+      "tool_call": true,
+      "type": "model"
+    },
+    {
+      "context_length": 1048576,
+      "context_window": 1048576,
+      "created": 0,
+      "created_at": "2025-01-01T00:00:00Z",
+      "display_name": "Gemini 2.5 Flash",
+      "id": "gemini/gemini-2.5-flash",
+      "magpie_label": "Gemini 2.5 Flash \u00b7 Gemini CLI",
+      "max_input_tokens": 1048576,
+      "max_output_tokens": 65536,
+      "modalities": {
+        "input": [
+          "text",
+          "image",
+          "audio",
+          "video",
+          "pdf"
+        ]
+      },
+      "object": "model",
+      "owned_by": "gemini",
+      "pricing": {
+        "completion": "0.0000025",
+        "input_cache_read": "0.00000003",
+        "prompt": "0.0000003"
+      },
+      "reasoning": true,
+      "reasoning_levels": [
+        "low",
+        "medium",
+        "high"
+      ],
+      "supported_parameters": [
+        "tools",
+        "tool_choice",
+        "reasoning"
+      ],
+      "supported_reasoning_levels": [
+        {
+          "effort": "low"
+        },
+        {
+          "effort": "medium"
+        },
+        {
+          "effort": "high"
+        }
+      ],
+      "tool_call": true,
+      "type": "model"
+    },
+    {
+      "context_length": 1048576,
+      "context_window": 1048576,
+      "created": 0,
+      "created_at": "2025-01-01T00:00:00Z",
+      "display_name": "Gemini 2.5 Flash Lite",
+      "id": "gemini/gemini-2.5-flash-lite",
+      "magpie_label": "Gemini 2.5 Flash Lite \u00b7 Gemini CLI",
+      "max_input_tokens": 1048576,
+      "max_output_tokens": 65536,
+      "modalities": {
+        "input": [
+          "text",
+          "image",
+          "audio",
+          "video",
+          "pdf"
+        ]
+      },
+      "object": "model",
+      "owned_by": "gemini",
+      "pricing": {
+        "completion": "0.0000004",
+        "input_cache_read": "0.00000001",
+        "prompt": "0.0000001"
+      },
+      "reasoning": true,
+      "reasoning_levels": [
+        "low",
+        "medium",
+        "high"
+      ],
+      "supported_parameters": [
+        "tools",
+        "tool_choice",
+        "reasoning"
+      ],
+      "supported_reasoning_levels": [
+        {
+          "effort": "low"
+        },
+        {
+          "effort": "medium"
+        },
+        {
+          "effort": "high"
+        }
+      ],
+      "tool_call": true,
+      "type": "model"
+    }
+  ],
+  "first_id": "empero/otter-alpha",
+  "has_more": false,
+  "last_id": "gemini/gemini-2.5-flash-lite",
+  "object": "list"
+}
